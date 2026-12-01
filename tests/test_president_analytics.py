@@ -149,12 +149,15 @@ def test_empty_profile_api_states(client, auth):
 
 
 def test_throttled_bucket_is_marked(client, auth, app):
-    db.session.add(WatchFetchLog(source_name="GDELT DOC", started_at=datetime.utcnow() - timedelta(minutes=5),
+    logged = datetime.utcnow() - timedelta(minutes=5)
+    db.session.add(WatchFetchLog(source_name="GDELT DOC", started_at=logged,
                                  status="throttled", http_status=429, items_fetched=0, items_matched=0))
     db.session.commit()
     series = client.get("/api/president/timeseries?hours=3", headers=auth).get_json()
-    last = series["buckets"][-1]
-    assert last["sources_throttled"] == ["GDELT DOC"] and last["total"] == 0
+    # The bucket that holds the logged time (5 minutes ago can be the previous hour just after :00).
+    parse = lambda s: datetime.fromisoformat(s.replace("Z", ""))  # noqa: E731
+    bucket = next(b for b in series["buckets"] if parse(b["start"]) <= logged < parse(b["end"]))
+    assert bucket["sources_throttled"] == ["GDELT DOC"] and bucket["total"] == 0
 
 
 # ---------------------------------------------------------------- API: traceability
@@ -258,7 +261,24 @@ def test_health_sources_lists_watch_connectors_and_keeps_existing_shape(client, 
 
 # ---------------------------------------------------------------- keyword summary / history
 
+def _bring_to_now():
+    """Shift every recorded item so the newest is one hour old, keeping their spacing.
+
+    The fixtures are real recorded responses with real dates; endpoints that look back a fixed
+    number of hours from now would otherwise lose them as the calendar moves on.
+    """
+    rows = WatchItem.query.all()
+    newest = max((i.published_at or i.first_seen_at) for i in rows)
+    delta = datetime.utcnow() - timedelta(hours=1) - newest
+    for row in rows:
+        if row.published_at:
+            row.published_at += delta
+        row.first_seen_at += delta
+    db.session.commit()
+
+
 def test_keyword_summary_counts_and_stance_trace_to_items(client, auth, huang_items):
+    _bring_to_now()
     body = client.get("/api/president/keywords/summary?hours=168&limit=15", headers=auth).get_json()
     assert body["items_considered"] == len(huang_items)
     assert body["terms"] and "huang" not in {t["term"] for t in body["terms"]}
@@ -271,6 +291,7 @@ def test_keyword_summary_counts_and_stance_trace_to_items(client, auth, huang_it
 
 
 def test_keyword_history_has_every_hour_and_matches_summary(client, auth, huang_items):
+    _bring_to_now()
     hist = client.get("/api/president/keywords/history?term=nvidia&hours=168", headers=auth).get_json()
     assert len(hist["points"]) == 168  # zero hours included, none omitted
     summary = client.get("/api/president/keywords/summary?hours=168&limit=200", headers=auth).get_json()

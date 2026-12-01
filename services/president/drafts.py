@@ -81,6 +81,11 @@ def generate(office, theme, headlines, timeout=180):
 
 # ---------------------------------------------------------------- no-model drafts
 
+def _n(count, word):
+    """'1 item', '2 items'."""
+    return f"{count} {word}{'' if count == 1 else 's'}"
+
+
 def _hashtag(text):
     words = [w for w in str(text).replace("#", " ").split() if w]
     if not words:
@@ -107,7 +112,7 @@ def template_draft(office, theme, items, tag_phrases=(), keywords=()):
         if item.tone in tones:
             tones[item.tone] += 1
     against = sum(1 for i in items if i.stance == "against")
-    summary = (f"{len(items)} critical item(s) about “{theme}” from {len(sources)} source(s)"
+    summary = (f"{_n(len(items), 'critical item')} about “{theme}” from {_n(len(sources), 'source')}"
                f" ({', '.join(sources[:3])}{'...' if len(sources) > 3 else ''}): {tones['criticism']} criticism,"
                f" {tones['mockery']} mockery, {against} with an against stance.")
     facts = [f"“{i.title_raw[:160]}” ({i.domain_or_account or i.source_name}): confirm what is accurate before replying."

@@ -130,6 +130,12 @@ def _tone_split(items):
 
 # ------------------------------------------------------------------ profile
 
+
+def _n(count, word):
+    """'1 item', '2 items'."""
+    return f"{count} {word}{'' if count == 1 else 's'}"
+
+
 @president_bp.route("/president/profile", methods=["GET"])
 def get_profile():
     row = WatchProfile.query.filter_by(active=True).order_by(WatchProfile.id.desc()).first()
@@ -413,8 +419,8 @@ def narratives():
     clusters = analytics.cluster_items(items)
     note = None
     if len(clusters) < 5:
-        note = (f"{len(clusters)} cluster(s) met the gate (≥3 items from ≥{analytics.CLUSTER_MIN_DOMAINS} "
-                f"distinct domains/accounts) among {len(items)} matched item(s). Nothing is padded.")
+        note = (f"{_n(len(clusters), 'story').replace('storys', 'stories')} met the gate (≥3 items from ≥{analytics.CLUSTER_MIN_DOMAINS} "
+                f"distinct domains/accounts) among {_n(len(items), 'matched item')}. Nothing is padded.")
     return jsonify({
         "hours": hours,
         "matched_items": len(items),
@@ -487,10 +493,10 @@ def counter_narratives():
     clusters = analytics.cluster_items(pool)
     note = None
     if not pool:
-        note = f"No critical or mocking items among {len(items)} matched item(s) in this period."
+        note = f"No critical or mocking items among {_n(len(items), 'matched item')} in this period."
     elif not clusters:
-        note = (f"{len(pool)} critical/mocking item(s), but no story reached the narrative gate "
-                f"(≥3 items from ≥{analytics.CLUSTER_MIN_DOMAINS} distinct sources). Recurring themes are listed instead.")
+        note = (f"{_n(len(pool), 'critical/mocking item')}, but no story reached the narrative gate "
+                f"(≥3 items from ≥{analytics.CLUSTER_MIN_DOMAINS} distinct sources). Recurring themes are listed below when two or more items share one.")
     return jsonify({
         "hours": hours, "start": _iso(start), "end": _iso(now),
         "matched_items": len(items), "pool": len(pool),
@@ -527,7 +533,7 @@ def mockery():
         "matched_items": len(items), "count": len(pool),
         "by_method": dict(Counter(i.tone_method or "mockery_cues" for i in pool)),
         "coverage": _coverage(items),
-        "note": None if pool else f"No mocking or satirical items among {len(items)} matched item(s) in this period.",
+        "note": None if pool else f"No mocking or satirical items among {_n(len(items), 'matched item')} in this period.",
         "themes": _themes(pool),
         "by_source": _by_source(pool),
         "items": _newest(pool),
@@ -607,7 +613,7 @@ def social():
         "platforms": platforms,
         "top_engaged": [item_json(i) for i in ranked[:15]],
         "x": _x_trends(active_profile()),
-        "note": None if pool else f"No social posts among {len(items)} matched item(s) in this period.",
+        "note": None if pool else f"No social posts among {_n(len(items), 'matched item')} in this period.",
     })
 
 
