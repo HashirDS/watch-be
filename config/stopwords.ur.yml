@@ -1,0 +1,49 @@
+# Presidential Watch keyword stopwords: URDU SCRIPT. Owned by the operator; edit freely.
+# Words are normalised like the phrase gate (Arabic yeh/kaf/heh folded, diacritics dropped),
+# but Urdu is never lower-cased or stemmed.
+words:
+  - کے
+  - کی
+  - کا
+  - نے
+  - سے
+  - میں
+  - پر
+  - اور
+  - ہے
+  - ہیں
+  - کو
+  - تھا
+  - جو
+  - بھی
+  - تھی
+  - تھے
+  - ہو
+  - ہوا
+  - ہوئی
+  - ہوئے
+  - یہ
+  - وہ
+  - اس
+  - ان
+  - ایک
+  - لیے
+  - لئے
+  - کیلئے
+  - کہ
+  - تک
+  - گیا
+  - گئی
+  - گئے
+  - کیا
+  - کر
+  - نہیں
+  - بعد
+  - ساتھ
+  - رہا
+  - رہی
+  - رہے
+  - والے
+  - والی
+  - دی
+  - دیا

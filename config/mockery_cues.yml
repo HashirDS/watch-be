@@ -1,0 +1,53 @@
+# Presidential Watch MOCKERY / SATIRE cues. Owned by the operator.
+#
+# A matched item whose title contains any of these (whole words after normalisation, in English,
+# Urdu script or Roman Urdu) is listed on the "Satire & mockery" page even when the local LLM is
+# off or has not classified it yet. The cue that fired is stored on the item (mockery_cues).
+# Emoji are matched as written.
+#
+# Starter list, written before the page existed. Keep it about ridicule (jokes, memes, trolling,
+# satire), not ordinary criticism: criticism has its own tone label.
+
+cues:
+  # English
+  - meme
+  - memes
+  - troll
+  - trolls
+  - trolled
+  - trolling
+  - roast
+  - roasted
+  - mocked
+  - mocking
+  - mockery
+  - ridicule
+  - ridiculed
+  - satire
+  - satirical
+  - parody
+  - spoof
+  - lookalike
+  - lookalikes
+  - funny
+  - hilarious
+  - joke
+  - jokes
+  - comedy
+  - lol
+  - "😂"
+  - "🤣"
+  - "🤡"
+  # Roman Urdu
+  - mazaq
+  - mazak
+  - mazaak
+  - tanz
+  - mazahiya
+  # Urdu
+  - مذاق
+  - طنز
+  - مزاحیہ
+  - ٹرول
+  - میم
+  - میمز

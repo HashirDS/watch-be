@@ -1,0 +1,9 @@
+{
+  "url": "https://www.brecorder.com/feeds/latest-news",
+  "status": 200,
+  "content_type": "application/xml; charset=UTF-8",
+  "etag": null,
+  "last_modified": "Tue, 24 Nov 2026 11:44:23 GMT",
+  "fetched_at": "2026-11-24T11:45:25.982358+00:00",
+  "bytes": 424313
+}

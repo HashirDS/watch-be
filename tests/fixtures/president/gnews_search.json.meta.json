@@ -1,0 +1,9 @@
+{
+  "url": "https://gnews.io/api/v4/search?q=%22president%22&lang=en&country=pk&in=title%2Cdescription%2Ccontent&max=10&sortby=publishedAt&apikey=REDACTED",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "etag": null,
+  "last_modified": null,
+  "fetched_at": "2026-11-24T08:02:52.831348+00:00",
+  "bytes": 10295
+}

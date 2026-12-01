@@ -1,0 +1,9 @@
+{
+  "url": "https://www.googleapis.com/youtube/v3/search?part=snippet&q=president&type=video&order=date&publishedAfter=2026-11-23T08%3A02%3A52Z&regionCode=PK&relevanceLanguage=en&maxResults=25&key=REDACTED",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "etag": null,
+  "last_modified": null,
+  "fetched_at": "2026-11-24T08:02:53.573837+00:00",
+  "bytes": 37580
+}

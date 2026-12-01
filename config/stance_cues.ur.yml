@@ -1,0 +1,64 @@
+# Presidential Watch stance cues: URDU SCRIPT. Owned by the operator.
+#
+# Same rules as stance_cues.en.yml. Cues are normalised before matching: Arabic yeh/kaf/heh
+# fold to their Urdu forms, diacritics and the ezafe kasra are dropped, so write cues plainly.
+#
+# Urdu is verb-final, so a negation usually FOLLOWS the cue ("حمایت نہیں کی"): scope is both.
+# Subject guard for Urdu: when the matched phrase is directly followed by an agent marker,
+# the office-holder is (or may be) the one acting, and no cue in the evidence is counted.
+#   «نے»       ergative: the phrase is the agent ("صدر مملکت نے ... مذمت کی").
+#   «کی کا کے» genitive: ambiguous between "by" and "of" the office-holder. Seen in recorded
+#               Radio Pakistan copy: «صدر اور وزیراعظم کی ... سکھ برادری کو مبارکباد» is their
+#               greeting to others, not support for them. Treated as agent, so it stays neutral.
+#               Remove these three if you would rather accept that ambiguity.
+#
+# Starter list, written before any data was collected. Do not tune it to force a split.
+
+threshold: 0.5
+negation_window: 3
+negation_scope: both
+# 0 = off. Urdu is verb-final, so a cue after the phrase is not the subject's own verb
+# («صدر مملکت پر تنقید» is criticism OF the office). The agent markers below do that job.
+subject_guard_window: 0
+agent_markers:
+  - نے
+  - کی
+  - کا
+  - کے
+
+support:
+  - تعریف
+  - سراہا
+  - سراہنا
+  - خراج تحسین
+  - حمایت
+  - خیرمقدم
+  - خیر مقدم
+  - مبارکباد
+  - شاباش
+
+against:
+  - تنقید
+  - مذمت
+  - مستعفی
+  - استعفی
+  - استعفے
+  - استعفیٰ
+  - مواخذہ
+  - احتجاج
+  - کرپشن
+  - بدعنوانی
+  - الزامات
+
+negation:
+  - نہیں
+  - نہ
+  - مت
+  - بغیر
+
+distancing:
+  - مبینہ
+  - دعوی
+  - دعویٰ
+  - اطلاعات کے مطابق
+  - ذرائع کے مطابق

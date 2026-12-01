@@ -1,0 +1,76 @@
+# Presidential Watch TONE cues: ENGLISH (also read with tone_cues.roman.yml for Latin-script items).
+# Owned by the operator; edit freely. Used by the rule-based tone classifier (rules_v1), which
+# needs no AI model. The stance cue lists are read too, so words there need not be repeated.
+# A cue next after the watched name (the office-holder doing the praising or criticising) does
+# not count, and a negation just before a cue cancels it, exactly as for stance.
+criticism:
+  - biggest beneficiary
+  - beneficiary of
+  - dangerous game
+  - exposed
+  - corruption exposed
+  - incompetent
+  - dictator
+  - looting
+  - corrupt
+  - slam
+  - blast
+  - accuse
+  - criticise
+  - criticize
+  - condemn
+  - condemns
+  - condemned
+  - denounce
+  - most corrupt
+  - accused
+  - accuses
+  - allegations
+  - alleged corruption
+  - scandal
+  - controversy
+  - controversial
+  - blasts
+  - blasted
+  - lashes out at
+  - outrage
+  - failed
+  - failure
+  - shame
+  - shameful
+  - disgrace
+  - illegitimate
+  - puppet
+  - looted
+  - loot
+  - thief
+  - mr ten percent
+  - mr 10 percent
+  - ten percent
+  - money laundering
+  - fake degree
+  - under scrutiny
+  - questions over
+  - grilled
+  - rejected by
+praise:
+  - great leader
+  - visionary
+  - statesman
+  - salute
+  - praise
+  - praises
+  - laud
+  - lauds
+  - hail
+  - hails
+  - commend
+  - commends
+  - tribute to
+  - pays tribute
+  - proud of
+  - hero
+  - best president
+  - wise leadership
+  - historic achievement
+  - well done

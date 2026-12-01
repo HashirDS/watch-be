@@ -1,0 +1,9 @@
+{
+  "url": "https://www.dawn.com/feeds/latest-news",
+  "status": 200,
+  "content_type": "application/xml; charset=UTF-8",
+  "etag": null,
+  "last_modified": "Tue, 24 Nov 2026 16:35:49 GMT",
+  "fetched_at": "2026-11-24T16:37:14.841419+00:00",
+  "bytes": 260735
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.app.com.pk/?feed=rss2&s=president",
+  "status": 200,
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "etag": "\"7d3018f415f7d4212fd79cdd160a5809\"",
+  "last_modified": "Tue, 24 Nov 2026 07:33:53 GMT",
+  "fetched_at": "2026-11-24T07:59:59.137058+00:00",
+  "bytes": 20239
+}

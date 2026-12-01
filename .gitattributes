@@ -1,0 +1,2 @@
+# Recorded live responses must stay byte-for-byte as served: no line-ending conversion.
+tests/fixtures/president/** -text

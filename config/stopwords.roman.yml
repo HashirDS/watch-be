@@ -1,0 +1,31 @@
+# Presidential Watch keyword stopwords: ROMAN URDU. Owned by the operator; edit freely.
+# Applied to every Latin-script token together with the English list.
+words:
+  - ke
+  - ki
+  - ka
+  - ne
+  - se
+  - main
+  - mein
+  - par
+  - pe
+  - aur
+  - hai
+  - hain
+  - ko
+  - tha
+  - thi
+  - bhi
+  - kya
+  - ye
+  - yeh
+  - wo
+  - woh
+  - nahi
+  - nahin
+  - liye
+  - kar
+  - kiya
+  - raha
+  - rahi

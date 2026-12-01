@@ -1,0 +1,649 @@
+<?xml version="1.0"?>
+<rss version="2.0" xml:base="link" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:media="http://www.rssboard.org/media-rss" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <channel>
+    <title>Asia - South China Morning Post</title>
+    <link>https://www.scmp.com/rss/3/feed</link>
+    <description>Breaking news, analysis and opinion from the SCMP's Asia edition.</description>
+    <language>en</language>
+    <image>
+      <url>https://assets-v2.i-scmp.com/production/static/img/icons/scmp-meta-1200x630.png</url>
+      <title>Asia - South China Morning Post</title>
+      <link>https://www.scmp.com</link>
+    </image>
+    <atom:link href="https://www.scmp.com/rss/3/feed" rel="self" type="application/rss+xml"/>
+    <item>
+      <author>Vincent Tan</author>
+      <dc:creator>Vincent Tan</dc:creator>
+      <description>Indonesian officials pitched closer artificial intelligence and green energy technology ties with China at a business forum in Shenzhen on Friday, seeking to move beyond the country’s traditional reliance on natural resources and develop higher-value industries.
+Chinese executives at the Indonesia-China Business Forum 2026, held on the sidelines of the Asia-Pacific Economic Cooperation summit, expressed interest in deepening their involvement in Southeast Asia’s largest economy while stressing...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/economics/article/3375656/indonesia-puts-skin-game-lure-chinese-tech-amid-us-rivalry</guid>
+      <link>https://www.scmp.com/week-asia/economics/article/3375656/indonesia-puts-skin-game-lure-chinese-tech-amid-us-rivalry</link>
+      <pubDate>Tue, 24 Nov 2026 13:26:16 +0000</pubDate>
+      <title>Indonesia puts ‘skin in the game’ to lure Chinese tech amid US rivalry</title>
+      <enclosure length="3336" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/b19c2d8c-3db7-49ea-9603-1dc2155f2caa_8b792b0f.jpg?itok=GAf0bGw7&amp;v=1795526765"/>
+      <media:content height="2224" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/b19c2d8c-3db7-49ea-9603-1dc2155f2caa_8b792b0f.jpg?itok=GAf0bGw7&amp;v=1795526765" width="3336"/>
+    </item>
+    <item>
+      <author>Ushar Daniele</author>
+      <dc:creator>Ushar Daniele</dc:creator>
+      <description>Malaysia’s four wins at Taiwan’s prestigious Golden Horse Film Festival have put the international appeal of the country’s multicultural storytelling in the spotlight, with filmmakers saying greater creative freedom and industry support could help turn the success into a breakthrough moment for Malaysian cinema.
+The victories at Sunday’s ceremony, often dubbed the Chinese-language Oscars, included a historic Best New Performer award for Malaysian Indian theatre actor Nandagopall Mohan in his...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/lifestyle-culture/article/3375651/malaysias-runaway-golden-horse-glory-fuels-demand-recognition-home</guid>
+      <link>https://www.scmp.com/week-asia/lifestyle-culture/article/3375651/malaysias-runaway-golden-horse-glory-fuels-demand-recognition-home</link>
+      <pubDate>Tue, 24 Nov 2026 12:54:38 +0000</pubDate>
+      <title>Malaysia’s runaway Golden Horse glory fuels demand for recognition at home</title>
+      <enclosure length="2730" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/30e48c8c-4292-4a9a-abe2-a6d9bf1cb5e7_d46f729f.jpg?itok=CztYEMf0&amp;v=1795524865"/>
+      <media:content height="4095" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/30e48c8c-4292-4a9a-abe2-a6d9bf1cb5e7_d46f729f.jpg?itok=CztYEMf0&amp;v=1795524865" width="2730"/>
+    </item>
+    <item>
+      <author>SCMP’s Asia desk</author>
+      <dc:creator>SCMP’s Asia desk</dc:creator>
+      <description>A newly identified luxury barge in North Korea’s eastern port city of Wonsan could be intended for use by leader Kim Jong-un to shore up loyalty among ruling elites and entertain foreign dignitaries, according to an analysis of satellite imagery.
+South Korean satellite imagery analysis firm SI Analytics said in a report released on Friday that the vessel might have been built to replace an ageing barge moored near Kim’s Songdowon villa, The Korea Herald reported.
+The villa, where Kim is believed...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/lifestyle-culture/article/3375646/luxury-barge-discovery-north-korea-raises-questions-about-un-sanctions-compliance</guid>
+      <link>https://www.scmp.com/week-asia/lifestyle-culture/article/3375646/luxury-barge-discovery-north-korea-raises-questions-about-un-sanctions-compliance</link>
+      <pubDate>Tue, 24 Nov 2026 12:30:58 +0000</pubDate>
+      <title>Luxury barge discovery in North Korea raises questions about UN sanctions compliance</title>
+      <enclosure length="2913" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/0df95214-7567-4d2e-a5e2-1f5b80906c5a_f9f9cbf5.jpg?itok=pO_Fn9pO&amp;v=1795523447"/>
+      <media:content height="1931" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/0df95214-7567-4d2e-a5e2-1f5b80906c5a_f9f9cbf5.jpg?itok=pO_Fn9pO&amp;v=1795523447" width="2913"/>
+    </item>
+    <item>
+      <author>SCMP’s Asia desk</author>
+      <dc:creator>SCMP’s Asia desk</dc:creator>
+      <description>An Australian teacher who sexually abused a 12-year-old pupil and gave birth to his child has been sentenced to 8½ years in prison and ordered to stay away from the boy for life.
+Naomi Tekea Craig, 34, admitted to having a 16-month “relationship” with the boy after she was caught sexually assaulting him on security cameras installed at his mother’s home, according to the Australian Broadcasting Corporation.
+Craig, then a married mother of one, met the boy when he and his family moved to Perth in...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/people/article/3375643/australian-music-teacher-jailed-8-1/2-years-raping-pupil-having-his-baby</guid>
+      <link>https://www.scmp.com/week-asia/people/article/3375643/australian-music-teacher-jailed-8-1/2-years-raping-pupil-having-his-baby</link>
+      <pubDate>Tue, 24 Nov 2026 12:09:47 +0000</pubDate>
+      <title>Australian music teacher jailed for 8½ years for raping pupil, having his baby</title>
+      <enclosure length="1472" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/9e814b26-8828-474b-8ccc-bc5ed410f088_b362de8b.jpg?itok=Yocix5rH&amp;v=1795522178"/>
+      <media:content height="982" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/9e814b26-8828-474b-8ccc-bc5ed410f088_b362de8b.jpg?itok=Yocix5rH&amp;v=1795522178" width="1472"/>
+    </item>
+    <item>
+      <author>Associated Press</author>
+      <dc:creator>Associated Press</dc:creator>
+      <description>An explosion at a hotpot restaurant in Vietnam’s capital of Hanoi on Tuesday, suspected to have been caused by a gas leak, killed six people, injured more than a dozen others and damaged nearby houses.
+VnExpress, an online news outlet, said that the explosion ⁠happened at 8am ‌at a food shop in Dong Da Street. The blast shattered windows, cracked walls and tore metal shutters from their frames, while corrugated roofs and awnings collapsed.
+The report said that the explosion damaged nearby houses...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375639/suspected-gas-explosion-vietnamese-hotpot-restaurant-kills-6</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375639/suspected-gas-explosion-vietnamese-hotpot-restaurant-kills-6</link>
+      <pubDate>Tue, 24 Nov 2026 11:32:25 +0000</pubDate>
+      <title>Suspected gas explosion at Vietnamese hotpot restaurant kills 6</title>
+      <enclosure length="1276" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/32644e26-e27e-4d47-8e74-5d51072d49c4_2b267d92.jpg?itok=m5Ox2yIG&amp;v=1795519943"/>
+      <media:content height="956" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/32644e26-e27e-4d47-8e74-5d51072d49c4_2b267d92.jpg?itok=m5Ox2yIG&amp;v=1795519943" width="1276"/>
+    </item>
+    <item>
+      <author>Resty Woro Yuniar</author>
+      <dc:creator>Resty Woro Yuniar</dc:creator>
+      <description>Chinese carmaker BYD’s facility in Indonesia continues to face pressure from a community group to hire more workers from the area, underlining the country’s challenge of balancing the needs of foreign investors with local employment demands.
+Analysts said protests by such groups could undermine investor confidence, while persistent gaps in workplace skills could leave local residents shut out from opportunities created by the country’s growing hi-tech manufacturing sector.
+On October 28, local...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/economics/article/3375633/byd-factory-protests-indonesia-expose-tensions-between-local-jobs-and-foreign-capital</guid>
+      <link>https://www.scmp.com/week-asia/economics/article/3375633/byd-factory-protests-indonesia-expose-tensions-between-local-jobs-and-foreign-capital</link>
+      <pubDate>Tue, 24 Nov 2026 11:00:29 +0000</pubDate>
+      <title>BYD factory protests in Indonesia expose tensions between local jobs and foreign capital</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/5d335095-7e4f-4d2e-8598-cc54f348b392_6228cc1c.jpg?itok=gTJtnM8g&amp;v=1795518028"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/5d335095-7e4f-4d2e-8598-cc54f348b392_6228cc1c.jpg?itok=gTJtnM8g&amp;v=1795518028" width="4095"/>
+    </item>
+    <item>
+      <author>Iris Deng,Ann Cao</author>
+      <dc:creator>Iris Deng,Ann Cao</dc:creator>
+      <description>Days of anxiety across Taiwan’s technology sector have given way to a sigh of relief, as Jensen Huang’s dramatic return to the helm of Nvidia helped fuel a blistering rally in chip and hardware stocks. His reinstatement could spur fresh investment in the island’s semiconductor industry, particularly if the US chip giant shifts more business away from mainland China, analysts said.
+Taipei’s benchmark Taiex index jumped nearly 9 per cent on Tuesday, after Nvidia restored Huang as CEO, president...</description>
+      <guid isPermaLink="true">https://www.scmp.com/tech/big-tech/article/3375627/why-taiwans-chip-industry-welcomes-jensen-huangs-nvidia-comeback</guid>
+      <link>https://www.scmp.com/tech/big-tech/article/3375627/why-taiwans-chip-industry-welcomes-jensen-huangs-nvidia-comeback</link>
+      <pubDate>Tue, 24 Nov 2026 11:00:11 +0000</pubDate>
+      <title>Why Taiwan’s chip industry welcomes Jensen Huang’s Nvidia comeback</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/2b4986cd-4457-4f4f-a1aa-424bb4c03c51_c975bf1e.jpg?itok=OdMuGKIS&amp;v=1795515505"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/2b4986cd-4457-4f4f-a1aa-424bb4c03c51_c975bf1e.jpg?itok=OdMuGKIS&amp;v=1795515505" width="4095"/>
+    </item>
+    <item>
+      <author>Associated Press</author>
+      <dc:creator>Associated Press</dc:creator>
+      <description>Casualties from landmines or unexploded ordnance reached a five-year high in 2025, with Southeast Asia making up a disproportionate number of those killed or wounded, largely due to Myanmar’s civil war, a report released on Tuesday showed.
+The annual global report by the International Campaign to Ban Landmines found civilians were the most affected, making up some 84 per cent of the 6,929 casualties recorded in 2025, and half of them were children.
+In Myanmar, where both government military...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/world/middle-east/article/3375629/myanmar-syria-top-list-global-landmine-casualties-hit-5-year-high-7000</guid>
+      <link>https://www.scmp.com/news/world/middle-east/article/3375629/myanmar-syria-top-list-global-landmine-casualties-hit-5-year-high-7000</link>
+      <pubDate>Tue, 24 Nov 2026 10:46:01 +0000</pubDate>
+      <title>Myanmar, Syria top list as global landmine casualties hit 5-year high of 7,000</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/b6550d7e-5519-4d68-8274-8aa35e69282d_8e3f8f3e.jpg?itok=vsbAUlEU&amp;v=1795517151"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/b6550d7e-5519-4d68-8274-8aa35e69282d_8e3f8f3e.jpg?itok=vsbAUlEU&amp;v=1795517151" width="4095"/>
+    </item>
+    <item>
+      <author>Iman Muttaqin Yusof</author>
+      <dc:creator>Iman Muttaqin Yusof</dc:creator>
+      <description>Malaysia’s reliance on other countries to take in its Rohingya refugees is coming under scrutiny following Turkey’s rejection of a proposed transfer, days after the UN’s top court found Myanmar responsible for genocide against the mostly Muslim minority.
+Prime Minister Anwar Ibrahim confirmed on Tuesday that Turkey was not prepared to accept 10,000 Rohingya from Malaysia, which hosts more than 133,000 members of the community. The Southeast Asian nation is not party to the UN Refugee Convention...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/people/article/3375614/what-next-malaysias-133000-rohingya-after-turkeys-refusal</guid>
+      <link>https://www.scmp.com/week-asia/people/article/3375614/what-next-malaysias-133000-rohingya-after-turkeys-refusal</link>
+      <pubDate>Tue, 24 Nov 2026 10:00:21 +0000</pubDate>
+      <title>What next for Malaysia’s 133,000 Rohingya after Turkey’s refusal?</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/7be394be-83c1-4b77-9007-ca1b9bf625d0_0f7ba759.jpg?itok=FSAD-E6x&amp;v=1795512264"/>
+      <media:content height="2726" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/7be394be-83c1-4b77-9007-ca1b9bf625d0_0f7ba759.jpg?itok=FSAD-E6x&amp;v=1795512264" width="4096"/>
+    </item>
+    <item>
+      <author>Biman Mukherji</author>
+      <dc:creator>Biman Mukherji</dc:creator>
+      <description>India’s decision to allow Japanese forces to conduct live-fire missile drills at its firing ranges signals a new level of cooperation between their militaries, analysts have said, as shared concerns over China push the two countries towards closer defence ties.
+“What we’re seeing is certainly an elevation of the security relationship. India and Japan have run joint exercises for years, but the fact that Delhi is letting another country’s forces fire long-range missiles from Indian soil is a...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/politics/article/3375590/why-japan-taking-its-missile-drills-indian-soil</guid>
+      <link>https://www.scmp.com/week-asia/politics/article/3375590/why-japan-taking-its-missile-drills-indian-soil</link>
+      <pubDate>Tue, 24 Nov 2026 09:00:10 +0000</pubDate>
+      <title>Why Japan is taking its missile drills to Indian soil</title>
+      <enclosure length="2637" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/63b94285-aab6-497f-bd6a-2147e5059e04_f76248ba.jpg?itok=3x2xXyQI&amp;v=1795504198"/>
+      <media:content height="1758" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/63b94285-aab6-497f-bd6a-2147e5059e04_f76248ba.jpg?itok=3x2xXyQI&amp;v=1795504198" width="2637"/>
+    </item>
+    <item>
+      <author>Associated Press</author>
+      <dc:creator>Associated Press</dc:creator>
+      <description>North Korea threatened on Tuesday to close a Swiss diplomatic office that opened in Pyongyang last month, condemning Switzerland for imposing sanctions on a youth camp in eastern North Korea over its alleged role in the transfer of children from Russia-occupied areas of Ukraine.
+Kim Yo-jong, the powerful sister of North Korean leader Kim Jong-un, described the Swiss sanctions on the Songdowon International Children’s Camp in the coastal city of Wonsan as an “open hostile act” and a “serious...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375602/north-korea-threatens-shut-swiss-office-over-russian-youth-camp-sanctions</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375602/north-korea-threatens-shut-swiss-office-over-russian-youth-camp-sanctions</link>
+      <pubDate>Tue, 24 Nov 2026 08:42:07 +0000</pubDate>
+      <title>North Korea threatens to shut Swiss office over Russian youth camp sanctions</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/2055a5dc-9c3d-4ed1-99bb-a54c506f9fee_a6fe5c09.jpg?itok=oP4m8p0z&amp;v=1795509723"/>
+      <media:content height="2695" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/2055a5dc-9c3d-4ed1-99bb-a54c506f9fee_a6fe5c09.jpg?itok=oP4m8p0z&amp;v=1795509723" width="4096"/>
+    </item>
+    <item>
+      <author>SCMP’s Asia desk</author>
+      <dc:creator>SCMP’s Asia desk</dc:creator>
+      <description>Prime Minister Anwar Ibrahim on Tuesday denied that the Malaysian government circulated Pardons Board minutes related to disgraced former leader Najib Razak’s house arrest, calling for an investigation into the controversy swirling around his administration.
+Anwar said certain sections of the document were declassified by the attorney general for submission to court regarding the case.
+“Don’t make accusations that the government circulated it. It did not. That is not true,” he told...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/politics/article/3375596/not-true-anwar-denies-malaysian-government-leaked-najib-pardon-minutes</guid>
+      <link>https://www.scmp.com/week-asia/politics/article/3375596/not-true-anwar-denies-malaysian-government-leaked-najib-pardon-minutes</link>
+      <pubDate>Tue, 24 Nov 2026 08:15:42 +0000</pubDate>
+      <title>‘Not true’: Anwar denies Malaysian government leaked Najib pardon minutes</title>
+      <enclosure length="3500" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/35740542-d871-48dd-bd89-d9e8f7d40bb2_1c962f55.jpg?itok=4iKc7S9u&amp;v=1795508126"/>
+      <media:content height="2333" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/35740542-d871-48dd-bd89-d9e8f7d40bb2_1c962f55.jpg?itok=4iKc7S9u&amp;v=1795508126" width="3500"/>
+    </item>
+    <item>
+      <author>Aidan Jones</author>
+      <dc:creator>Aidan Jones</dc:creator>
+      <description>Every November, or thereabouts, Thais float candlelit baskets down rivers to carry away the year’s bad luck.
+Prajak Kruasree, a 68-year-old village elder in Mae Sai, Chiang Rai province, used to watch the Sai River come alive with those small, flickering lights.
+But this year, he says his community cannot pay its respects to the water as part of the annual Loy Krathong festival – because the water has been poisoned.
+“There is no tap water,” Prajak told This Week in Asia. “The province announced...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/health-environment/article/3375587/people-are-going-die-thailands-toxic-rivers-zombie-fish-sow-dread</guid>
+      <link>https://www.scmp.com/week-asia/health-environment/article/3375587/people-are-going-die-thailands-toxic-rivers-zombie-fish-sow-dread</link>
+      <pubDate>Tue, 24 Nov 2026 08:00:11 +0000</pubDate>
+      <title>‘People are going to die’: Thailand’s toxic rivers, ‘zombie’ fish sow dread</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/8b326d16-3f32-438d-ae94-09a966e3cd2f_34405a10.jpg?itok=qzHS4onM&amp;v=1795503937"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/8b326d16-3f32-438d-ae94-09a966e3cd2f_34405a10.jpg?itok=qzHS4onM&amp;v=1795503937" width="4095"/>
+    </item>
+    <item>
+      <author>SCMP</author>
+      <dc:creator>SCMP</dc:creator>
+      <description>We have selected seven stories from the SCMP’s coverage of Asia over the past week that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing.
+1. Kim Jong-un’s daughter wears European ski gear worth over a year’s pay
+Kim Ju-ae, the daughter of North Korean leader Kim Jong-un, has drawn attention after official photos of her hitting the slopes at a ski resort under development sparked speculation over the cost of...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/article/3375586/kim-ju-aes-luxury-ski-gear-elon-musk-developing-philippine-islands-7-asia-highlights</guid>
+      <link>https://www.scmp.com/news/asia/article/3375586/kim-ju-aes-luxury-ski-gear-elon-musk-developing-philippine-islands-7-asia-highlights</link>
+      <pubDate>Tue, 24 Nov 2026 07:30:05 +0000</pubDate>
+      <title>Kim Ju-ae’s luxury ski gear; Elon Musk developing Philippine islands: 7 Asia highlights</title>
+      <enclosure length="3000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/46d4b658-436d-4e7d-8515-010d6b022190_61658c26.jpg?itok=-1NFRuY9&amp;v=1795503589"/>
+      <media:content height="1904" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/46d4b658-436d-4e7d-8515-010d6b022190_61658c26.jpg?itok=-1NFRuY9&amp;v=1795503589" width="3000"/>
+    </item>
+    <item>
+      <author>Vincent Chow,Howard Liu</author>
+      <dc:creator>Vincent Chow,Howard Liu</dc:creator>
+      <description>North Korea appears to have unveiled its first domestic artificial intelligence chatbot, according to state television footage analysed by a US-based research programme that monitors the secretive country.
+Named Fountain of Wisdom, the system was developed by Kim Il-sung University’s AI research institute alongside Phurunhanul Trading, a Pyongyang software developer, according to a report published last week by Martyn Williams, a senior fellow at the Stimson Centre, which runs the 38 North...</description>
+      <guid isPermaLink="true">https://www.scmp.com/tech/tech-trends/article/3375563/north-korea-unveils-first-ai-chatbot-it-wont-answer-uncultured-questions</guid>
+      <link>https://www.scmp.com/tech/tech-trends/article/3375563/north-korea-unveils-first-ai-chatbot-it-wont-answer-uncultured-questions</link>
+      <pubDate>Tue, 24 Nov 2026 06:00:12 +0000</pubDate>
+      <title>North Korea unveils first AI chatbot, but it won’t answer ‘uncultured questions’</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/c55c07fd-ebc6-4914-9bf8-18a5ba8ff18f_b1204c74.jpg?itok=8s54zNl7&amp;v=1795494825"/>
+      <media:content height="2303" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/c55c07fd-ebc6-4914-9bf8-18a5ba8ff18f_b1204c74.jpg?itok=8s54zNl7&amp;v=1795494825" width="4095"/>
+    </item>
+    <item>
+      <author>Vincent Tan</author>
+      <dc:creator>Vincent Tan</dc:creator>
+      <description>Malaysian Prime Minister Anwar Ibrahim has pushed back against claims that he is “too pro-Chinese” and said he was confident of winning back Malay voters after his party failed to win a single seat in the Melaka state election, the third state defeat for his coalition this year.
+“To me, Malays and Chinese are my people,” Anwar said in an interview with the South China Morning Post, conceding that while his government’s policies had benefited the country, the effects might not have been evenly...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/people/article/3375435/malaysias-anwar-rejects-claims-he-too-pro-chinese</guid>
+      <link>https://www.scmp.com/week-asia/people/article/3375435/malaysias-anwar-rejects-claims-he-too-pro-chinese</link>
+      <pubDate>Tue, 24 Nov 2026 06:00:06 +0000</pubDate>
+      <title>Malaysia’s Anwar rejects claims he is ‘too pro-Chinese’</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/f89881d3-69fa-48a6-bc8d-918b462e7c73_027bc888.jpg?itok=z5sIFOKz&amp;v=1795412912"/>
+      <media:content height="2732" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/f89881d3-69fa-48a6-bc8d-918b462e7c73_027bc888.jpg?itok=z5sIFOKz&amp;v=1795412912" width="4096"/>
+    </item>
+    <item>
+      <author>Vincent Tan</author>
+      <dc:creator>Vincent Tan</dc:creator>
+      <description>A proposed undersea power link between Malaysia’s Sabah state and the southern Philippines has been hailed by Philippine President Ferdinand Marcos Jnr as a major step towards Asean’s vision for a regional electricity grid, yet questions remain over whether it can deliver cheaper, more reliable power.
+Announcing the proposed Sabah–Mindanao connection on November 17, Marcos said the bloc had made “some serious progress” towards cross-border electricity trading, with plans now extending beyond...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/economics/article/3375514/philippines-touts-power-cable-malaysias-sabah-yet-sabah-no-rush</guid>
+      <link>https://www.scmp.com/week-asia/economics/article/3375514/philippines-touts-power-cable-malaysias-sabah-yet-sabah-no-rush</link>
+      <pubDate>Tue, 24 Nov 2026 04:30:09 +0000</pubDate>
+      <title>Philippines touts power cable to Malaysia’s Sabah, yet Sabah is in no rush</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/7a96276f-29c9-48ac-a170-c3b8b926f3b4_47e78c15.jpg?itok=DStfHEZf&amp;v=1795442345"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/7a96276f-29c9-48ac-a170-c3b8b926f3b4_47e78c15.jpg?itok=DStfHEZf&amp;v=1795442345" width="4095"/>
+    </item>
+    <item>
+      <author>Agence France-Presse</author>
+      <dc:creator>Agence France-Presse</dc:creator>
+      <description>Singapore is working with the US to stop companies “exploiting” the country as they divert US microchips to other destinations, Prime Minister Lawrence Wong said on Tuesday.
+Wong told reporters in Australia that Singapore was not involved in the US investigation into AI chip giant Nvidia, but was conducting its own investigation into breaches by companies of Singapore law.
+“We are also looking at companies that may be using Singapore and exploiting Singapore’s position to transship and divert...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375560/pm-wong-vows-stop-firms-exploiting-singapore-ai-chip-re-routing</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375560/pm-wong-vows-stop-firms-exploiting-singapore-ai-chip-re-routing</link>
+      <pubDate>Tue, 24 Nov 2026 04:06:52 +0000</pubDate>
+      <title>PM Wong vows to stop firms ‘exploiting’ Singapore for AI chip re-routing</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/24d20acd-e916-44f9-9ce3-f66af6e23fb4_1edfec8a.jpg?itok=Jfx4XlkB&amp;v=1795493210"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/24d20acd-e916-44f9-9ce3-f66af6e23fb4_1edfec8a.jpg?itok=Jfx4XlkB&amp;v=1795493210" width="4095"/>
+    </item>
+    <item>
+      <author>Zuraidah Ibrahim,Vincent Tan</author>
+      <dc:creator>Zuraidah Ibrahim,Vincent Tan</dc:creator>
+      <description>China has been “extremely reasonable” in its negotiations with Malaysia over their competing claims in the South China Sea and discussions will continue as long as certain core sensitivities are respected, according to Prime Minister Anwar Ibrahim.
+He said each country had “red lines” it would not compromise on: areas China considered too close to its interests, and waters Malaysia considered “undisputedly Malaysian borders”.
+“OK, we don’t touch that,” he said in an interview with the South...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/politics/article/3375503/malaysias-anwar-says-beijing-extremely-reasonable-south-china-sea-talks</guid>
+      <link>https://www.scmp.com/week-asia/politics/article/3375503/malaysias-anwar-says-beijing-extremely-reasonable-south-china-sea-talks</link>
+      <pubDate>Tue, 24 Nov 2026 03:00:08 +0000</pubDate>
+      <title>Malaysia’s Anwar says Beijing ‘extremely reasonable’ in South China Sea talks</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/25b3edc6-245b-4d05-8e7e-61dec2adf1b1_1ebe1bd4.jpg?itok=FxTF-8VU&amp;v=1795432709"/>
+      <media:content height="2845" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/25b3edc6-245b-4d05-8e7e-61dec2adf1b1_1ebe1bd4.jpg?itok=FxTF-8VU&amp;v=1795432709" width="4095"/>
+    </item>
+    <item>
+      <author>Reuters</author>
+      <dc:creator>Reuters</dc:creator>
+      <description>Japanese and South Korean stocks surged in early trade on Tuesday, tracking big gains on Wall Street after the shock reinstatement of Nvidia CEO Jensen Huang.
+The benchmark Kospi was up 338.61 points, or 7.19 per cent, at 5,047.15 on Tuesday morning after gains triggered a five-minute “sidecar” curb on programme trading.
+Japan’s Nikkei 225 was up 3.88 per cent at 58,623.73 points.
+In overnight trade, shares of Nvidia rose more than 30 per cent on Huang’s reinstatement as CEO in a stunning...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375547/jensen-huangs-nvidia-return-buoys-south-korea-japan-stocks</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375547/jensen-huangs-nvidia-return-buoys-south-korea-japan-stocks</link>
+      <pubDate>Tue, 24 Nov 2026 02:55:06 +0000</pubDate>
+      <title>Jensen Huang’s Nvidia return buoys South Korea, Japan stocks</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/e77b5952-3e29-492f-981b-fcb1b9f5d3b3_380eae9d.jpg?itok=QolCVEP-&amp;v=1795489084"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/24/e77b5952-3e29-492f-981b-fcb1b9f5d3b3_380eae9d.jpg?itok=QolCVEP-&amp;v=1795489084" width="4095"/>
+    </item>
+    <item>
+      <author>Ralph Jennings</author>
+      <dc:creator>Ralph Jennings</dc:creator>
+      <description>China and Thailand have agreed a new sanitation protocol for exports of Thai durian to raise Beijing’s “confidence” in the trade and protect billions of dollars’ worth of shipments, according to Thailand’s Ministry of Commerce.
+The two governments updated plant health guidelines and procedures to clarify shipping requirements and establish a “systematic” approach to managing quarantine pests, the ministry announced on Sunday via its official website.
+“This is intended to build confidence among...</description>
+      <guid isPermaLink="true">https://www.scmp.com/economy/china-economy/article/3375498/thailand-agrees-new-durian-export-rules-china-protect-us5-billion-trade</guid>
+      <link>https://www.scmp.com/economy/china-economy/article/3375498/thailand-agrees-new-durian-export-rules-china-protect-us5-billion-trade</link>
+      <pubDate>Tue, 24 Nov 2026 01:00:11 +0000</pubDate>
+      <title>Thailand agrees new durian export rules with China to protect US$5 billion trade</title>
+      <enclosure length="3710" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/9afd60dc-c0f0-4813-8401-ef80e48634e0_51663453.jpg?itok=R0wL3SLB&amp;v=1795431209"/>
+      <media:content height="2473" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/9afd60dc-c0f0-4813-8401-ef80e48634e0_51663453.jpg?itok=R0wL3SLB&amp;v=1795431209" width="3710"/>
+    </item>
+    <item>
+      <author>Zuraidah Ibrahim,Vincent Tan</author>
+      <dc:creator>Zuraidah Ibrahim,Vincent Tan</dc:creator>
+      <description>China has never raised any concerns about Malaysia being close to the United States nor stood in the way of any technology arrangements with the Americans, the Southeast Asian country’s Prime Minister Anwar Ibrahim has said.
+In an interview with the South China Morning Post in Shenzhen before a bilateral meeting with China’s President Xi Jinping, Anwar said he found Beijing easier to deal with than Washington but maintained that his government was not leaning towards one side or the other.
+The...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/politics/article/3375516/malaysias-anwar-says-easier-deal-china-us-amid-tech-tensions</guid>
+      <link>https://www.scmp.com/week-asia/politics/article/3375516/malaysias-anwar-says-easier-deal-china-us-amid-tech-tensions</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:19 +0000</pubDate>
+      <title>Malaysia’s Anwar says easier to deal with China than US amid tech tensions</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/9d3f541c-04de-408d-9fb9-325cb8843777_5c79ac3a.jpg?itok=TtCw4w_Q&amp;v=1795443435"/>
+      <media:content height="2782" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/9d3f541c-04de-408d-9fb9-325cb8843777_5c79ac3a.jpg?itok=TtCw4w_Q&amp;v=1795443435" width="4095"/>
+    </item>
+    <item>
+      <author>Reuters</author>
+      <dc:creator>Reuters</dc:creator>
+      <description>Indonesia confirmed on ⁠Monday the deaths of 24 ⁠people in a fire that tore ⁠through a factory at the weekend, as rescuers braved unstable structures in the burned wreckage in the search for about 30 people still missing.
+Authorities were still investigating the cause of the fire, which broke out on Saturday evening in one building of the ‌Fonusa Agung Mulia confectionery factory in Cikande in Banten province, about an hour’s drive from Jakarta.
+Said Iqbal, a presidential adviser on labour...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375508/indonesia-says-24-killed-factory-fire-rescuers-search-dozens-missing</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375508/indonesia-says-24-killed-factory-fire-rescuers-search-dozens-missing</link>
+      <pubDate>Mon, 23 Nov 2026 12:52:00 +0000</pubDate>
+      <title>Indonesia says 24 killed in factory fire, rescuers search for dozens missing</title>
+      <enclosure length="3740" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/a3f98f8e-97ef-4d35-b1dd-0c62b43952eb_3465cf3a.jpg?itok=1hqSbTto&amp;v=1795438307"/>
+      <media:content height="2158" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/a3f98f8e-97ef-4d35-b1dd-0c62b43952eb_3465cf3a.jpg?itok=1hqSbTto&amp;v=1795438307" width="3740"/>
+    </item>
+    <item>
+      <author>Vincent Tan</author>
+      <dc:creator>Vincent Tan</dc:creator>
+      <description>The South China Morning Post and the Southeast Asian Futures Initiative Centre (SEAFIC) on Monday signed an agreement to stage the inaugural Asean Futurist Conference, set to take place on April 19 next year in Kuala Lumpur.
+The one-day, exclusive by invitation-only event will gather about 150 leaders across government, business and academia to examine trends shaping regional competitiveness over the next decade.
+SCMP publisher Tammy Tam and SEAFIC chairman Tengku Zafrul Aziz signed for their...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/economics/article/3375507/scmp-seafic-sign-3-year-deal-host-asean-futurist-conference</guid>
+      <link>https://www.scmp.com/week-asia/economics/article/3375507/scmp-seafic-sign-3-year-deal-host-asean-futurist-conference</link>
+      <pubDate>Mon, 23 Nov 2026 12:30:49 +0000</pubDate>
+      <title>SCMP, SEAFIC sign 3-year deal to host Asean Futurist Conference</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/6b1b4768-0a0b-41d4-ab51-c371bfa50f9a_0b1ffe1b.jpg?itok=eTh6SJlM&amp;v=1795437040"/>
+      <media:content height="2551" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/6b1b4768-0a0b-41d4-ab51-c371bfa50f9a_0b1ffe1b.jpg?itok=eTh6SJlM&amp;v=1795437040" width="4095"/>
+    </item>
+    <item>
+      <author>Johannes Nugroho</author>
+      <dc:creator>Johannes Nugroho</dc:creator>
+      <description>Indonesia’s President Prabowo Subianto on Monday nominated Agriculture Minister Andi Amran Sulaiman and former foreign minister Sugiono to replace Gibran Rakabuming Raka as vice-president, in a move analysts said reflected his preference for consolidating power around himself.
+But it was the exclusion of Sufmi Dasco Ahmad, a powerful figure in Prabowo’s Gerindra Party and one of his closest political allies, which observers found particularly significant, signalling that the president was...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375506/indonesias-prabowo-names-2-vp-candidates-replace-gibran</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375506/indonesias-prabowo-names-2-vp-candidates-replace-gibran</link>
+      <pubDate>Mon, 23 Nov 2026 11:48:58 +0000</pubDate>
+      <title>Are Prabowo’s 2 Indonesian VP picks a sign that his aim is power consolidation?</title>
+      <enclosure length="2881" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/bd21a60e-3f39-4849-bd0b-19a10658af2c_d2d097b9.jpg?itok=v6gLtrcX&amp;v=1795441768"/>
+      <media:content height="1921" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/bd21a60e-3f39-4849-bd0b-19a10658af2c_d2d097b9.jpg?itok=v6gLtrcX&amp;v=1795441768" width="2881"/>
+    </item>
+    <item>
+      <author>Reuters</author>
+      <dc:creator>Reuters</dc:creator>
+      <description>Australia will treat artificial intelligence as a key challenge in ⁠its foreign policy, warning the ⁠technology was reshaping society’s foundations ⁠and giving overseas actors new ways to interfere in its democracy.
+In a major address to parliament on Tuesday setting out Australia’s changing foreign policy approach, Foreign Minister Penny Wong is expected to name AI alongside forces such as the growing influence ‌of middle powers and strategic competition between the US and China.
+“Technology is...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/australasia/article/3375502/australia-treat-ai-key-foreign-policy-challenge-warning-risks-democracy</guid>
+      <link>https://www.scmp.com/news/asia/australasia/article/3375502/australia-treat-ai-key-foreign-policy-challenge-warning-risks-democracy</link>
+      <pubDate>Mon, 23 Nov 2026 11:13:50 +0000</pubDate>
+      <title>Australia to treat AI as key foreign policy challenge, warning of risks to democracy</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/abb09849-6e7a-4fa4-9b15-b47630fec891_24861936.jpg?itok=blbSCnF8&amp;v=1795432415"/>
+      <media:content height="1755" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/abb09849-6e7a-4fa4-9b15-b47630fec891_24861936.jpg?itok=blbSCnF8&amp;v=1795432415" width="4095"/>
+    </item>
+    <item>
+      <author>Kolette Lim</author>
+      <dc:creator>Kolette Lim</dc:creator>
+      <description>Singapore’s push to embed artificial intelligence into financial systems could help Southeast Asia develop a more tightly connected digital economy, but significant differences in technological readiness across the region threaten to complicate that goal, observers have said.
+Singapore Deputy Prime Minister Gan Kim Yong on Wednesday announced three initiatives aimed at tackling financial crime, improving financing access for smaller businesses and enabling safer transactions carried out by AI...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/economics/article/3375479/singapores-ai-finance-push-could-unite-regions-digital-economy-can-asean-keep</guid>
+      <link>https://www.scmp.com/week-asia/economics/article/3375479/singapores-ai-finance-push-could-unite-regions-digital-economy-can-asean-keep</link>
+      <pubDate>Mon, 23 Nov 2026 11:00:11 +0000</pubDate>
+      <title>Singapore’s AI finance push could unite region’s digital economy. But can Asean keep up?</title>
+      <enclosure length="3840" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/03b81f42-0948-495d-b59a-ba264360a5e9_0fec4773.jpg?itok=h8E8YLxS&amp;v=1795425115"/>
+      <media:content height="2160" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/03b81f42-0948-495d-b59a-ba264360a5e9_0fec4773.jpg?itok=h8E8YLxS&amp;v=1795425115" width="3840"/>
+    </item>
+    <item>
+      <author>Park Chan-kyong</author>
+      <dc:creator>Park Chan-kyong</dc:creator>
+      <description>South Korea’s education minister resigned on Sunday days after the country’s national university entrance exam took place, in a move analysts see as an attempt to contain the fallout from a row over AI-assisted cheating before it damages the president’s already sagging approval ratings.
+Choi Kyo-jin’s resignation, which was swiftly accepted by President Lee Jae Myung, has been widely interpreted as a de facto dismissal following the confusion surrounding anti-cheating measures for the College...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/politics/article/3375480/south-koreas-education-chief-has-gone-its-ai-exam-headache-has-not</guid>
+      <link>https://www.scmp.com/week-asia/politics/article/3375480/south-koreas-education-chief-has-gone-its-ai-exam-headache-has-not</link>
+      <pubDate>Mon, 23 Nov 2026 09:29:42 +0000</pubDate>
+      <title>South Korea’s education chief has gone. Its AI exam headache has not</title>
+      <enclosure length="2500" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/b73594ed-60f6-4009-8632-06128712491f_a5167525.jpg?itok=nUmbm2m3&amp;v=1795425224"/>
+      <media:content height="1668" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/b73594ed-60f6-4009-8632-06128712491f_a5167525.jpg?itok=nUmbm2m3&amp;v=1795425224" width="2500"/>
+    </item>
+    <item>
+      <author>SCMP’s Asia desk</author>
+      <dc:creator>SCMP’s Asia desk</dc:creator>
+      <description>More than half of office staff in South Korea fear that work-related photos of themselves could be used in AI-assisted sex crimes such as deepfakes, according to a recent survey.
+The poll, commissioned by labour rights group Workplace Gapjil 119, surveyed 1,000 employees aged 19 and older. According to the findings, released on Sunday, 53.1 per cent were worried photos of them posted on company intranets, messaging apps or social media platforms could be exploited for artificial...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375482/south-korean-workers-fear-ai-deepfake-abuse-firms-lack-safeguards-poll</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375482/south-korean-workers-fear-ai-deepfake-abuse-firms-lack-safeguards-poll</link>
+      <pubDate>Mon, 23 Nov 2026 09:19:42 +0000</pubDate>
+      <title>South Korean workers fear AI deepfake abuse as firms lack safeguards: poll</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/91e53771-022f-4444-9758-1a3c6efe8930_33a8d7bd.jpg?itok=Ryn229TZ&amp;v=1795425581"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/91e53771-022f-4444-9758-1a3c6efe8930_33a8d7bd.jpg?itok=Ryn229TZ&amp;v=1795425581" width="4095"/>
+    </item>
+    <item>
+      <author>Reuters</author>
+      <dc:creator>Reuters</dc:creator>
+      <description>Indonesia’s government is formulating a plan to reap more state benefits from mining firms, whether through equity ownership or revenue, in efforts to increase ‌state earnings, its energy and mining minister said on Monday.
+Indonesian President Prabowo Subianto recently said the state should secure “at least 70 per cent of benefits from all mining permits” without elaborating on the details, unsettling miners in the resource-rich nation. Indonesia is the world’s top exporter of thermal coal,...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375474/indonesia-plans-70-mining-shares-or-revenue-be-state-controlled</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375474/indonesia-plans-70-mining-shares-or-revenue-be-state-controlled</link>
+      <pubDate>Mon, 23 Nov 2026 09:05:30 +0000</pubDate>
+      <title>Indonesia plans for 70% of mining shares or revenue to be state-controlled</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/e437f426-35d5-46fd-99e5-dc36ad90d700_83d38e7f.jpg?itok=H8RxKN_B&amp;v=1795424724"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/e437f426-35d5-46fd-99e5-dc36ad90d700_83d38e7f.jpg?itok=H8RxKN_B&amp;v=1795424724" width="4095"/>
+    </item>
+    <item>
+      <author>Sam Beltran</author>
+      <dc:creator>Sam Beltran</dc:creator>
+      <description>Washington’s newly announced multibillion-dollar military financing package for the Philippines signals a bid to push Manila to shoulder greater responsibility for its own defence, although some observers warn that the move could deepen dependence on American hardware and threaten Philippine self-reliance.
+Unveiled in connection with US President Donald Trump’s visit to Manila last week, the package includes more than US$2 billion in loans and US$400 million in military financing, although...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375471/trumps-us24bn-defence-package-philippines-push-self-reliance</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375471/trumps-us24bn-defence-package-philippines-push-self-reliance</link>
+      <pubDate>Mon, 23 Nov 2026 08:53:18 +0000</pubDate>
+      <title>Trump’s US$2.4b defence package for the Philippines: a push for self-reliance?</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/6cc95b9c-71d8-4b1d-b85e-8fecfc0e3e07_3adae65e.jpg?itok=n0qh-8tm&amp;v=1795423986"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/6cc95b9c-71d8-4b1d-b85e-8fecfc0e3e07_3adae65e.jpg?itok=n0qh-8tm&amp;v=1795423986" width="4095"/>
+    </item>
+    <item>
+      <author>Reuters</author>
+      <dc:creator>Reuters</dc:creator>
+      <description>National Australia Bank (NAB) said on Monday it ⁠had apologised to ⁠staff after some found out they ⁠had been laid off through an automated email accidentally sent before they had been formally notified.
+The bank, which last month announced plans to slash 2,500 jobs in the next year, said ‌the emails were “mistakenly sent” to some employees who had requested a voluntary redundancy package as part of the restructure.
+The emails were not meant to be sent before staff had received an outcome of the...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/australasia/article/3375458/australian-bank-apologises-after-staff-learn-lay-offs-automated-email</guid>
+      <link>https://www.scmp.com/news/asia/australasia/article/3375458/australian-bank-apologises-after-staff-learn-lay-offs-automated-email</link>
+      <pubDate>Mon, 23 Nov 2026 07:55:11 +0000</pubDate>
+      <title>Australian bank apologises after staff learn of lay-offs via automated email</title>
+      <enclosure length="3000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/77447bd5-d474-49db-b73f-aa254aeecbca_4b804f75.jpg?itok=BEXxd9Rr&amp;v=1795420506"/>
+      <media:content height="2036" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/77447bd5-d474-49db-b73f-aa254aeecbca_4b804f75.jpg?itok=BEXxd9Rr&amp;v=1795420506" width="3000"/>
+    </item>
+    <item>
+      <author>Reuters</author>
+      <dc:creator>Reuters</dc:creator>
+      <description>India’s food safety regulator has found a sample of Bisleri International’s packaged drinking water ‌unsafe in a major setback for the country’s biggest and best-known bottled water brand, and a government source said samples from all companies would now be tested.
+In light of the findings, the Food Safety and Standards Authority of India planned to test more Bisleri samples from across the nation, as well as those of other companies, a government source said on Monday.
+Bisleri competes with...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/south-asia/article/3375438/india-test-all-bottled-water-brands-after-bisleri-sample-found-unsafe</guid>
+      <link>https://www.scmp.com/news/asia/south-asia/article/3375438/india-test-all-bottled-water-brands-after-bisleri-sample-found-unsafe</link>
+      <pubDate>Mon, 23 Nov 2026 05:59:04 +0000</pubDate>
+      <title>India to test all bottled water brands after Bisleri sample found unsafe</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/d8fb2772-f1b4-4fbc-8b3f-994f53f9441f_31bb7ebf.jpg?itok=qIJer8w5&amp;v=1795412071"/>
+      <media:content height="2988" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/d8fb2772-f1b4-4fbc-8b3f-994f53f9441f_31bb7ebf.jpg?itok=qIJer8w5&amp;v=1795412071" width="4095"/>
+    </item>
+    <item>
+      <author>The Korea Times</author>
+      <dc:creator>The Korea Times</dc:creator>
+      <description>South Korea’s rights watchdog said on Monday it recommended that an immigration detention centre minimise restrictions on detainees’ freedom of communication, after it found that a facility violated a detainee’s right to pursue happiness by not allowing a video call with a dying father.
+The National Human Rights Commission of Korea, which made the recommendation last week, called on the centre to guarantee that detainees can use their personal mobile phones to the extent necessary in urgent and...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375434/south-korea-rights-body-raps-centre-after-detainee-denied-final-call-dying-father</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375434/south-korea-rights-body-raps-centre-after-detainee-denied-final-call-dying-father</link>
+      <pubDate>Mon, 23 Nov 2026 05:13:04 +0000</pubDate>
+      <title>South Korea rights body raps centre after detainee denied final call to dying father</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/43c318b8-c90b-449b-b9de-01268789044d_95420587.jpg?itok=67JHaHIU&amp;v=1795409808"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/43c318b8-c90b-449b-b9de-01268789044d_95420587.jpg?itok=67JHaHIU&amp;v=1795409808" width="4095"/>
+    </item>
+    <item>
+      <author>Agence France-Presse</author>
+      <dc:creator>Agence France-Presse</dc:creator>
+      <description>Beneath a tangle of highway in the Malaysian capital of Kuala Lumpur, a family of otters rolls around in a patch of riverside sand, delighting the few passers-by who notice them.
+Small groups of otters are now being seen regularly in parts of the city, including along the once heavily polluted Klang River.
+Theories vary on whether the smooth-coated otters, classed as vulnerable by the International Union for Conservation of Nature, have returned to the city or were hiding in plain sight all...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375422/otterly-delighted-rare-malaysian-wildlife-returns-once-polluted-kuala-lumpur-river</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375422/otterly-delighted-rare-malaysian-wildlife-returns-once-polluted-kuala-lumpur-river</link>
+      <pubDate>Mon, 23 Nov 2026 04:16:05 +0000</pubDate>
+      <title>Otterly delightful: rare Malaysian wildlife returns to once-polluted Kuala Lumpur river</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/94aaff95-60b6-43e3-9d27-81aadbc9434f_a7274c2c.jpg?itok=oWQhnOI4&amp;v=1795406316"/>
+      <media:content height="2731" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/94aaff95-60b6-43e3-9d27-81aadbc9434f_a7274c2c.jpg?itok=oWQhnOI4&amp;v=1795406316" width="4096"/>
+    </item>
+    <item>
+      <author>The Star</author>
+      <dc:creator>The Star</dc:creator>
+      <description>Indonesian, Bangladeshi and Indian nationals have received the most “not-to-land” (NTL) notices in Malaysia over the past three years, according to the country’s immigration chief.
+Indonesian nationals accounted for 34,650 notices, Bangladeshis for 27,504 and Indians for 22,350 between January 2024 and last month, he told local media.
+An NTL notice is issued when a traveller is refused entry at a border or airport in Malaysia and told to return to their last point of embarkation. In the first 10...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375419/indonesians-bangladeshis-indians-top-malaysias-list-travellers-denied-entry</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375419/indonesians-bangladeshis-indians-top-malaysias-list-travellers-denied-entry</link>
+      <pubDate>Mon, 23 Nov 2026 03:40:10 +0000</pubDate>
+      <title>Indonesians, Bangladeshis, Indians top Malaysia’s list of travellers denied entry</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/d120a23f-c073-4214-b2ae-5c13d6abf157_c70c6850.jpg?itok=ApX0wnq_&amp;v=1795405199"/>
+      <media:content height="2731" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/d120a23f-c073-4214-b2ae-5c13d6abf157_c70c6850.jpg?itok=ApX0wnq_&amp;v=1795405199" width="4096"/>
+    </item>
+    <item>
+      <author>Kyodo</author>
+      <dc:creator>Kyodo</dc:creator>
+      <description>Workers from South Asian countries such as Bangladesh and Nepal are making their mark on Japan’s agricultural sector, outpacing their Southeast Asian counterparts as Tokyo races to address a persistent labour shortage in its farms.
+Mirai, a Tokyo-based company dedicated to training and retaining skilled foreign workers, has introduced its first Bangladeshi candidates for farm work, signalling South Asia’s rise as a fresh labour source while the flow from Vietnam and the Philippines slows.
+After...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375413/japan-looks-bangladesh-nepal-farm-workers-southeast-asian-arrivals-slow</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375413/japan-looks-bangladesh-nepal-farm-workers-southeast-asian-arrivals-slow</link>
+      <pubDate>Mon, 23 Nov 2026 02:44:20 +0000</pubDate>
+      <title>Japan looks to Bangladesh, Nepal for farm workers  as Southeast Asian arrivals slow</title>
+      <enclosure length="3968" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/8674834e-6eaf-48dd-81ba-24282cc86f52_0c349adf.jpg?itok=6gTfJO8p&amp;v=1795400740"/>
+      <media:content height="2645" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/8674834e-6eaf-48dd-81ba-24282cc86f52_0c349adf.jpg?itok=6gTfJO8p&amp;v=1795400740" width="3968"/>
+    </item>
+    <item>
+      <author>Agence France-Presse</author>
+      <dc:creator>Agence France-Presse</dc:creator>
+      <description>Kim Jong-un said North Korea would strive to achieve “power and capability” to ensure its security and peace but would not pursue supremacy, state media reported on Monday.
+Kim made the remarks at a ceremony to receive credentials from newly appointed ambassadors – including Russia’s – in a rare departure from protocol, as the task has traditionally been performed by a senior official rather than Kim himself.
+The ceremony followed Kim’s snubbing of US President Donald Trump’s overtures last week...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375409/north-korea-seeks-power-security-not-supremacy-kim-says</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375409/north-korea-seeks-power-security-not-supremacy-kim-says</link>
+      <pubDate>Mon, 23 Nov 2026 01:43:25 +0000</pubDate>
+      <title>North Korea seeks power for security, not supremacy, Kim says</title>
+      <enclosure length="3704" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/a5b29344-4a14-4cda-8b09-7326e84fee0e_7a50ebbf.jpg?itok=P0ag5K-J&amp;v=1795398193"/>
+      <media:content height="3811" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/23/a5b29344-4a14-4cda-8b09-7326e84fee0e_7a50ebbf.jpg?itok=P0ag5K-J&amp;v=1795398193" width="3704"/>
+    </item>
+    <item>
+      <author>Biman Mukherji</author>
+      <dc:creator>Biman Mukherji</dc:creator>
+      <description>India may struggle to catch up with the United States and China in the race to develop cutting-edge artificial intelligence, but analysts say its growing partnership with Singapore could offer it another path to becoming a major AI player.
+By combining India’s vast software talent pool and domestic market with Singapore’s capital and hardware ecosystem, the two could develop a model for building and exporting AI technology to rival industry leaders.
+One sign of the deepening cooperation came in...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/economics/article/3375271/indias-tech-talent-meets-singapores-capital-match-made-ai-heaven</guid>
+      <link>https://www.scmp.com/week-asia/economics/article/3375271/indias-tech-talent-meets-singapores-capital-match-made-ai-heaven</link>
+      <pubDate>Mon, 23 Nov 2026 01:00:09 +0000</pubDate>
+      <title>India’s tech talent meets Singapore’s capital: match made in AI heaven?</title>
+      <enclosure length="2638" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/039e82f2-1b11-4af1-8b4d-6927f77f34fb_c7360325.jpg?itok=j3Jg_1JH&amp;v=1795177332"/>
+      <media:content height="4096" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/039e82f2-1b11-4af1-8b4d-6927f77f34fb_c7360325.jpg?itok=j3Jg_1JH&amp;v=1795177332" width="2638"/>
+    </item>
+    <item>
+      <author>Xinyi Wu</author>
+      <dc:creator>Xinyi Wu</dc:creator>
+      <description>Danny Quah is an economics professor at the National University of Singapore’s Lee Kuan Yew School of Public Policy. He served as the school’s dean between 2018 and 2025, and has consulted for, among others, the World Bank, the Bank of England and the Monetary Authority of Singapore.
+Here, he discusses how the Association of Southeast Asian Nations (Asean) navigates the US-China rivalry, yuan internationalisation in the region and why the “China shock” has played out differently in Southeast...</description>
+      <guid isPermaLink="true">https://www.scmp.com/economy/global-economy/article/3375234/danny-quah-how-asean-charts-its-own-course-amid-fierce-us-china-rivalry</guid>
+      <link>https://www.scmp.com/economy/global-economy/article/3375234/danny-quah-how-asean-charts-its-own-course-amid-fierce-us-china-rivalry</link>
+      <pubDate>Sun, 22 Nov 2026 22:00:12 +0000</pubDate>
+      <title>Danny Quah on how Asean charts its own course amid fierce US-China rivalry</title>
+      <enclosure length="2983" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/b7338423-60fd-411b-8c72-918cac089ac2_072547bd.jpg?itok=OKI8YpUm&amp;v=1795167423"/>
+      <media:content height="2756" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/b7338423-60fd-411b-8c72-918cac089ac2_072547bd.jpg?itok=OKI8YpUm&amp;v=1795167423" width="2983"/>
+    </item>
+    <item>
+      <author>Kyodo</author>
+      <dc:creator>Kyodo</dc:creator>
+      <description>Calls grew on Sunday for Education Minister Yoshihiro Seki to step down over revelations that senior bureaucrats had given presentations to businesspeople at his fundraising parties.
+Yuichiro Tamaki, leader of the major opposition Democratic Party for the People, said Seki, who assumed his post in a Cabinet reshuffle in September, should face a censure motion in the Senate.
+Critics say Seki’s events blurred the line between official government duties and political fundraising, as the bureaucrats...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375387/calls-grow-japans-education-minister-step-down-over-scandals</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375387/calls-grow-japans-education-minister-step-down-over-scandals</link>
+      <pubDate>Sun, 22 Nov 2026 12:59:50 +0000</pubDate>
+      <title>Calls grow for Japan’s education minister to step down over scandals</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/bd3c6c0a-94f2-4f2a-b743-2c15bf118c5a_f7f288b0.jpg?itok=Z1sSq6_c&amp;v=1795352373"/>
+      <media:content height="3017" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/bd3c6c0a-94f2-4f2a-b743-2c15bf118c5a_f7f288b0.jpg?itok=Z1sSq6_c&amp;v=1795352373" width="4096"/>
+    </item>
+    <item>
+      <author>Reuters</author>
+      <dc:creator>Reuters</dc:creator>
+      <description>Indonesian ⁠police removed 24 body bags from ⁠a factory destroyed by fire in Java on Sunday as firefighters battled remaining hotspots a day after the blaze tore through the building and a search for dozens of missing workers was suspended overnight.
+The fire broke out ‌on Saturday evening at the Fonusa Agung Mulia confectionery factory in Cikande, in the Serang regency. The factory is part of Indonesia’s United Family Food company, founded in 1981, according to its website.
+Metro TV footage...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375375/indonesia-searches-50-recovers-7-body-bags-after-factory-fire</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375375/indonesia-searches-50-recovers-7-body-bags-after-factory-fire</link>
+      <pubDate>Sun, 22 Nov 2026 09:45:40 +0000</pubDate>
+      <title>Search for Indonesia factory fire missing to resume on Monday</title>
+      <enclosure length="1599" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/bcc6d8ff-71bf-41db-8867-dfefb7cd3891_db138a2a.jpg?itok=iClPYZ1K&amp;v=1795340727"/>
+      <media:content height="899" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/bcc6d8ff-71bf-41db-8867-dfefb7cd3891_db138a2a.jpg?itok=iClPYZ1K&amp;v=1795340727" width="1599"/>
+    </item>
+    <item>
+      <author>Johannes Nugroho</author>
+      <dc:creator>Johannes Nugroho</dc:creator>
+      <description>By pushing for joint maritime development in the South China Sea to boost economic ties with Beijing, Indonesian President Prabowo Subianto has renewed questions about whether Jakarta is softening its long-standing rejection of the Asian superpower’s claims in the waterway.
+“We are already finding a strong future of cooperation in the South China Sea. I’m pleased that there’s been already [an] exchange of notes in the areas of joint development,” Prabowo said, thanking President Xi Jinping and...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/politics/article/3375366/are-economic-ties-beijing-reshaping-indonesias-south-china-sea-playbook</guid>
+      <link>https://www.scmp.com/week-asia/politics/article/3375366/are-economic-ties-beijing-reshaping-indonesias-south-china-sea-playbook</link>
+      <pubDate>Sun, 22 Nov 2026 08:00:09 +0000</pubDate>
+      <title>Are economic ties with Beijing reshaping Indonesia’s South China Sea playbook?</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/4e54d7a3-13c1-4909-aa94-ee7383f385f5_5f91dda4.jpg?itok=CCh4MCZh&amp;v=1795331289"/>
+      <media:content height="2301" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/4e54d7a3-13c1-4909-aa94-ee7383f385f5_5f91dda4.jpg?itok=CCh4MCZh&amp;v=1795331289" width="4096"/>
+    </item>
+    <item>
+      <author>Agence France-Presse</author>
+      <dc:creator>Agence France-Presse</dc:creator>
+      <description>South Korea’s education minister resigned on Sunday over an artificial intelligence-assisted cheating scandal that erupted ahead of the country’s major college entrance exam this week.
+The country has been gripped by fears of AI-assisted exam cheating since last Sunday, when the top scorer in a national tax accountant exam confessed to using a miniature camera and smartphone to achieve a near-perfect score, just four days before the crucial college entrance exam known as the Suneung.
+The annual...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/east-asia/article/3375362/south-koreas-education-minister-quits-amid-backlash-over-anti-cheating-exam-checks</guid>
+      <link>https://www.scmp.com/news/asia/east-asia/article/3375362/south-koreas-education-minister-quits-amid-backlash-over-anti-cheating-exam-checks</link>
+      <pubDate>Sun, 22 Nov 2026 06:36:57 +0000</pubDate>
+      <title>South Korea’s education minister quits amid backlash over anti-cheating exam checks</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/98e06e28-620a-41ec-b5d7-a38d33e6d7ac_f575bba3.jpg?itok=Q3J9yFX9&amp;v=1795329403"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/22/98e06e28-620a-41ec-b5d7-a38d33e6d7ac_f575bba3.jpg?itok=Q3J9yFX9&amp;v=1795329403" width="4095"/>
+    </item>
+    <item>
+      <author>Ushar Daniele</author>
+      <dc:creator>Ushar Daniele</dc:creator>
+      <description>An ornate archway adorned with the Hindu deities Shiva, Parvati, Ganesha and Murugan marks the entrance to Kampung Chetti, a centuries-old village in Malaysia’s historic Melaka state.
+The blue-and-pink arch, flanked by elephant sculptures, opens onto a narrow street lined with modest houses, where marigold garlands hang over doorways and traditions handed down through generations remain part of daily life.
+As the name suggests, the village is home to the Chetti Melaka, or Peranakan Indians,...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/lifestyle-culture/article/3375247/malaysias-chetti-melaka-how-hindu-malay-community-keeps-its-roots-alive</guid>
+      <link>https://www.scmp.com/week-asia/lifestyle-culture/article/3375247/malaysias-chetti-melaka-how-hindu-malay-community-keeps-its-roots-alive</link>
+      <pubDate>Sun, 22 Nov 2026 06:00:10 +0000</pubDate>
+      <title>Malaysia’s Chetti Melaka: how a Hindu-Malay community keeps its roots alive</title>
+      <enclosure length="867" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/e39a9169-b315-4f57-b174-5824569b9542_d670d3f4.jpg?itok=o0wP6_PD&amp;v=1795169705"/>
+      <media:content height="1156" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/e39a9169-b315-4f57-b174-5824569b9542_d670d3f4.jpg?itok=o0wP6_PD&amp;v=1795169705" width="867"/>
+    </item>
+    <item>
+      <author>Kolette Lim</author>
+      <dc:creator>Kolette Lim</dc:creator>
+      <description>Singapore has long sought to become Southeast Asia’s premier biomedicine hub – with its investments and initiatives having already attracted some of the world’s biggest pharmaceutical manufacturers.
+But as competition for investment in the sector intensifies, industry experts say the city state needs to use its scientific strengths to produce commercially successful medicines, while overcoming the limitations of its small domestic market.
+Bayer, the German pharmaceutical giant, hopes Singapore...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/health-environment/article/3375240/singapore-hosts-8-top-10-drug-makers-now-it-needs-commercial-wins</guid>
+      <link>https://www.scmp.com/week-asia/health-environment/article/3375240/singapore-hosts-8-top-10-drug-makers-now-it-needs-commercial-wins</link>
+      <pubDate>Sun, 22 Nov 2026 02:00:08 +0000</pubDate>
+      <title>Singapore hosts 8 of the top 10 drug makers – now it needs commercial wins</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/49260132-c1c7-4e60-a368-f09e265a35fd_89cde90d.jpg?itok=A_u16N_I&amp;v=1795168470"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/49260132-c1c7-4e60-a368-f09e265a35fd_89cde90d.jpg?itok=A_u16N_I&amp;v=1795168470" width="4095"/>
+    </item>
+    <item>
+      <author>Julian Ryall</author>
+      <dc:creator>Julian Ryall</dc:creator>
+      <description>Japanese Prime Minister Sanae Takaichi is facing growing backlash from fellow conservatives over plans to rein in the country’s next five-year defence budget, but analysts say pressure from Washington could pose an even bigger challenge.
+The dispute pits demands for a stronger military against Japan’s economic constraints, with a weak yen and concerns over government finances complicating Takaichi’s efforts to satisfy both her political allies and US President Donald Trump.
+The finance ministry...</description>
+      <guid isPermaLink="true">https://www.scmp.com/week-asia/politics/article/3375224/weak-yen-tax-cuts-put-japans-defence-plans-trump-bind</guid>
+      <link>https://www.scmp.com/week-asia/politics/article/3375224/weak-yen-tax-cuts-put-japans-defence-plans-trump-bind</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:12 +0000</pubDate>
+      <title>Weak yen, tax cuts put Japan’s defence plans in a Trump bind</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/c722a4e9-ea2f-49be-a46f-5ffc4b9387d7_e0734ec9.jpg?itok=Uy-rV7so&amp;v=1795164429"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/20/c722a4e9-ea2f-49be-a46f-5ffc4b9387d7_e0734ec9.jpg?itok=Uy-rV7so&amp;v=1795164429" width="4095"/>
+    </item>
+    <item>
+      <author>Ronny P. Sasmita</author>
+      <dc:creator>Ronny P. Sasmita</dc:creator>
+      <description>The most revealing moment of the 49th Asean summit in Manila might have occurred beyond the plenary hall. On November 15, as Southeast Asian governments gathered to reaffirm regional cooperation, Australia and the Philippines signed a new defence cooperation arrangement intended to make their military partnership more practical.
+The timing was striking: the Association of Southeast Asian Nations (Asean) was celebrating its central role even as two partners were building security mechanisms...</description>
+      <guid isPermaLink="true">https://www.scmp.com/opinion/asia-opinion/article/3374878/australia-philippine-deal-exposes-where-aseans-architecture-weakest</guid>
+      <link>https://www.scmp.com/opinion/asia-opinion/article/3374878/australia-philippine-deal-exposes-where-aseans-architecture-weakest</link>
+      <pubDate>Sat, 21 Nov 2026 21:30:05 +0000</pubDate>
+      <title>Australia-Philippines deal exposes where Asean’s architecture is weakest</title>
+      <enclosure length="4000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/18/632b0047-2a1c-4216-bdb4-1be31b92144d_ec4c6037.jpg?itok=yASbME4n&amp;v=1794989484"/>
+      <media:content height="2672" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/18/632b0047-2a1c-4216-bdb4-1be31b92144d_ec4c6037.jpg?itok=yASbME4n&amp;v=1794989484" width="4000"/>
+    </item>
+    <item>
+      <author>Agence France-Presse</author>
+      <dc:creator>Agence France-Presse</dc:creator>
+      <description>The EU and Indonesia officially signed a trade deal to open up their markets in Brussels on Saturday, paving the way for the accord to come into force early next year.
+EU chief Ursula von der Leyen and Indonesian Minister of Economic Affairs Airlangga Hartarto attended a signing ceremony for a pact that Brussels said is projected to increase European Union exports to Southeast Asia’s largest economy by almost 40 per cent within 15 years.
+“This is one of the most ambitious deals the European...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal</guid>
+      <link>https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal</link>
+      <pubDate>Sat, 21 Nov 2026 13:46:13 +0000</pubDate>
+      <title>Indonesia, EU sign ‘ambitious’ trade deal</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/21/a19afd8c-8876-4faf-9e3b-4dfc160e9ae0_6a2c5432.jpg?itok=9PZLccGM&amp;v=1795268772"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/21/a19afd8c-8876-4faf-9e3b-4dfc160e9ae0_6a2c5432.jpg?itok=9PZLccGM&amp;v=1795268772" width="4095"/>
+    </item>
+    <item>
+      <author>Agence France-Presse</author>
+      <dc:creator>Agence France-Presse</dc:creator>
+      <description>At least 11 people have died and more than 180 have been hospitalised after drinking suspected tainted alcohol in India’s northeastern state of Manipur.
+The victims fell ill after consuming the liquor, Chief Minister Yumnam Khemchand Singh said in a statement on Friday.
+“Over 180 patients have been admitted in the two hospitals so far, while the death toll has reached 11 in the last 48 hours,” the statement said.
+He also ordered an inquiry into the incident, saying those responsible would be...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/asia/south-asia/article/3375332/india-tainted-alcohol-leaves-11-dead-over-180-hospitalised</guid>
+      <link>https://www.scmp.com/news/asia/south-asia/article/3375332/india-tainted-alcohol-leaves-11-dead-over-180-hospitalised</link>
+      <pubDate>Sat, 21 Nov 2026 11:36:40 +0000</pubDate>
+      <title>In India, tainted alcohol leaves 11 dead, over 180 hospitalised</title>
+      <enclosure length="2760" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/21/b6ae5070-152b-4031-8a59-d09022883f35_c6f4a798.jpg?itok=A5RI2Ynl&amp;v=1795260989"/>
+      <media:content height="1848" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/21/b6ae5070-152b-4031-8a59-d09022883f35_c6f4a798.jpg?itok=A5RI2Ynl&amp;v=1795260989" width="2760"/>
+    </item>
+  </channel>
+</rss>

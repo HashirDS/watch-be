@@ -1,0 +1,84 @@
+# Presidential Watch stance cues: ENGLISH. Owned by the operator.
+#
+# Edit freely; the app reloads this file on every scoring pass (no restart, no code change).
+# Cues are matched as whole phrases after the same normalisation as the phrase gate
+# (case-folded, whitespace collapsed). Keep cues generic: never name a person or office here.
+#
+# How a cue is scored (services/president/stance.py):
+#   * Only matched items are scored, on the "evidence" text: the title when the profile
+#     phrase matched in the title, otherwise the body sentences that contain the phrase.
+#   * A cue preceded by a negation word within `negation_window` tokens is dropped
+#     (not flipped: "did not criticise" is not praise).
+#   * If any distancing marker appears in the evidence, every cue counts half.
+#   * Subject guard: a cue within `subject_guard_window` tokens AFTER the matched phrase is the
+#     office-holder's own action ("... lauds efforts of ...", "... condemns attack") and is ignored.
+#   * confidence = |support - against| / (support + against + 1); below `threshold` -> neutral.
+#
+# Starter list, written before any data was collected. Expect press copy to stay mostly neutral.
+# Do not tune these lists to make the support/against split look fuller than the text is.
+
+threshold: 0.5
+negation_window: 3
+negation_scope: before        # before | after | both
+subject_guard_window: 3
+
+support:
+  - praised
+  - lauded
+  - hailed
+  - applauded
+  - commended
+  - appreciated
+  - welcomed
+  - endorsed
+  - backed
+  - stands with
+  - standing with
+  - congratulated
+  - congratulates
+
+against:
+  - criticised
+  - criticized
+  - criticises
+  - criticizes
+  - slammed
+  - slams
+  - denounced
+  - censured
+  - under fire
+  - backlash
+  - calls for resignation
+  - demands resignation
+  - resignation demand
+  - impeach
+  - impeachment
+  - no-confidence
+  - no confidence
+  - protest against
+  - corruption
+
+negation:
+  - not
+  - no
+  - never
+  - without
+  - nor
+  - didn't
+  - doesn't
+  - isn't
+  - wasn't
+  - won't
+  - cannot
+
+distancing:
+  - alleged
+  - allegedly
+  - reportedly
+  - claims
+  - claimed
+  - according to
+  - rumour
+  - rumor
+  - unverified
+  - purported

@@ -1,0 +1,49 @@
+# Presidential Watch stance cues: ROMAN URDU. Owned by the operator.
+#
+# Roman Urdu is written in Latin letters, so it is applied together with the English cues
+# to any Latin-script item. Spelling varies a lot; add the variants you actually see.
+# Like Urdu script, negation often follows the cue. «ne» (agent) and «ki/ka/ke» (genitive,
+# ambiguous by/of) after the phrase mark the office-holder as the actor: see stance_cues.ur.yml.
+#
+# Starter list, written before any data was collected. Do not tune it to force a split.
+
+threshold: 0.5
+negation_window: 3
+negation_scope: both
+subject_guard_window: 3
+agent_markers:
+  - ne
+  - ki
+  - ka
+  - ke
+
+support:
+  - tareef
+  - tarif
+  - khiraj e tehseen
+  - himayat
+  - zindabad
+  - mubarakbad
+  - shabash
+
+against:
+  - tanqeed
+  - tanqid
+  - muzammat
+  - mustafi
+  - istifa
+  - murdabad
+  - ehtijaj
+
+negation:
+  - nahi
+  - nahin
+  - na
+  - mat
+  - bina
+
+distancing:
+  - mubayyana
+  - mubina
+  - dawa
+  - ke mutabiq

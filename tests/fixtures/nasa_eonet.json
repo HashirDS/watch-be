@@ -1,0 +1,287 @@
+{
+  "title": "EONET Events",
+  "events": [
+    {
+      "id": "EONET_26159",
+      "title": "Tropical Cyclone 03S",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26159",
+      "closed": null,
+      "categories": [
+        {
+          "id": "severeStorms",
+          "title": "Severe Storms"
+        }
+      ],
+      "sources": [
+        {
+          "id": "JTWC",
+          "url": "https://www.metoc.navy.mil/jtwc/products/sh0327.tcw"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 35.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-07T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            52.6,
+            -13.5
+          ]
+        },
+        {
+          "magnitudeValue": 35.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            52.3,
+            -13.4
+          ]
+        },
+        {
+          "magnitudeValue": 35.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            51.3,
+            -12.5
+          ]
+        },
+        {
+          "magnitudeValue": 30.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            50.9,
+            -11.9
+          ]
+        },
+        {
+          "magnitudeValue": 25.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            50.5,
+            -11.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_26157",
+      "title": "Typhoon Cempaka",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26157",
+      "closed": null,
+      "categories": [
+        {
+          "id": "severeStorms",
+          "title": "Severe Storms"
+        }
+      ],
+      "sources": [
+        {
+          "id": "JTWC",
+          "url": "https://www.metoc.navy.mil/jtwc/products/wp3126.tcw"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 35.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-07T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            144.2,
+            19.1
+          ]
+        },
+        {
+          "magnitudeValue": 50.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-07T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            142.9,
+            19.8
+          ]
+        },
+        {
+          "magnitudeValue": 60.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-07T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            141.5,
+            20.5
+          ]
+        },
+        {
+          "magnitudeValue": 60.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-07T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            140.2,
+            21
+          ]
+        },
+        {
+          "magnitudeValue": 65.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            138.9,
+            21.4
+          ]
+        },
+        {
+          "magnitudeValue": 65.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            137.5,
+            22
+          ]
+        },
+        {
+          "magnitudeValue": 65.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            136.5,
+            22.4
+          ]
+        },
+        {
+          "magnitudeValue": 70.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-08T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            135.6,
+            23.1
+          ]
+        },
+        {
+          "magnitudeValue": 80.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-09T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            134.9,
+            23.8
+          ]
+        },
+        {
+          "magnitudeValue": 85.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-09T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            134.9,
+            24
+          ]
+        },
+        {
+          "magnitudeValue": 90.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-09T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            135.3,
+            24.3
+          ]
+        },
+        {
+          "magnitudeValue": 95.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-09T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            136.6,
+            24.6
+          ]
+        },
+        {
+          "magnitudeValue": 95.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-10T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            138,
+            25
+          ]
+        },
+        {
+          "magnitudeValue": 90.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-10T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            139.9,
+            25.4
+          ]
+        },
+        {
+          "magnitudeValue": 85.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-10T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            142.1,
+            26.1
+          ]
+        },
+        {
+          "magnitudeValue": 80.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-10T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            144.6,
+            26.9
+          ]
+        },
+        {
+          "magnitudeValue": 70.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-11T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            146.7,
+            27.7
+          ]
+        },
+        {
+          "magnitudeValue": 65.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-11T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            150.2,
+            29.1
+          ]
+        },
+        {
+          "magnitudeValue": 65.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-11-11T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            154.1,
+            30.2
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns="http://purl.org/rss/1.0/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <channel rdf:about="https://asia.nikkei.com/rss/feed/nar" xml:lang="en-GB">
+    <title>Nikkei Asia</title>
+    <link>https://asia.nikkei.com/</link>
+    <description/>
+    <items>
+      <rdf:Seq>
+        <rdf:li resource="https://asia.nikkei.com/business/insurance/japan-life-insurers-profits-climb-20-on-strong-investment-returns"/>
+        <rdf:li resource="https://asia.nikkei.com/business/markets/property/tokyo-existing-condo-prices-post-1st-year-on-year-drop-in-over-13-years"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/international-relations/countries-avoid-open-support-for-icc-as-trump-ramps-up-attacks"/>
+        <rdf:li resource="https://asia.nikkei.com/business/automobiles/thailand-vehicle-production-hits-6-year-low-after-flooding"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/china-places-shanghai-party-chief-chen-jining-under-investigation"/>
+        <rdf:li resource="https://asia.nikkei.com/business/business-deals/japan-fund-advantage-partners-to-invest-in-finland-e-methane-project"/>
+        <rdf:li resource="https://asia.nikkei.com/spotlight/huawei-crackdown/china-s-huawei-says-it-has-homegrown-answer-to-us-chip-design-tool-curbs"/>
+        <rdf:li resource="https://asia.nikkei.com/business/markets/ipo/indonesia-and-thailand-drag-down-asean-s-2026-ipo-proceeds"/>
+        <rdf:li resource="https://asia.nikkei.com/business/markets/asian-stocks-leap-on-return-of-nvidia-s-jensen-huang"/>
+        <rdf:li resource="https://asia.nikkei.com/business/food-beverage/asahi-taps-australian-brand-to-cultivate-japan-s-premium-gin-market"/>
+        <rdf:li resource="https://asia.nikkei.com/economy/trade/indonesia-eu-trade-deal-sparks-ambitious-hopes-and-transition-concerns"/>
+        <rdf:li resource="https://asia.nikkei.com/spotlight/supply-chain/asia-s-nvidia-suppliers-give-cautious-welcome-to-huang-return"/>
+        <rdf:li resource="https://asia.nikkei.com/business/tech/semiconductors/us-to-place-megaspeed-on-trade-blacklist-amid-nvidia-scandal"/>
+        <rdf:li resource="https://asia.nikkei.com/business/transportation/vietnam-awards-400m-high-speed-rail-study-to-french-led-consortium"/>
+        <rdf:li resource="https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/anthropic-ipo-raises-the-bar-for-asia-s-ai-labs"/>
+        <rdf:li resource="https://asia.nikkei.com/business/automobiles/electric-vehicles/eu-s-ev-incentives-to-exclude-japan-made-cars-even-in-amended-proposal"/>
+        <rdf:li resource="https://asia.nikkei.com/business/tech/semiconductors/huang-s-nvidia-return-sets-up-clash-with-china-hawks-in-congress"/>
+        <rdf:li resource="https://asia.nikkei.com/business/technology/nikkei-asia-forum-the-global-chip-game-our-predictions-for-2027"/>
+        <rdf:li resource="https://asia.nikkei.com/economy/singapore-gdp-grows-6.1-in-q3-as-ai-demand-stays-strong"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/defense/japan-to-bolster-coast-guard-with-patrol-boats-drones-to-counter-china"/>
+        <rdf:li resource="https://asia.nikkei.com/spotlight/asean-money/southeast-asia-s-concert-ticket-wars-turn-malaysian-fans-into-concierges"/>
+        <rdf:li resource="https://asia.nikkei.com/business/energy/tokyo-power-provider-to-unify-cleanup-of-fukushima-nuclear-accident-site"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/japan-s-defense-spending-pitted-against-sales-tax-cut-in-budget-tug-of-war"/>
+        <rdf:li resource="https://asia.nikkei.com/business/technology/japan-backs-kawasaki-heavy-s-sea-drone-trial-for-offshore-wind-inspections"/>
+        <rdf:li resource="https://asia.nikkei.com/opinion/us-democrats-sweep-narrows-trump-s-iran-options-oil-markets-murky"/>
+        <rdf:li resource="https://asia.nikkei.com/business/transportation/japan-trading-houses-grow-aircraft-part-ties-as-airlines-rely-on-aging-jets"/>
+        <rdf:li resource="https://asia.nikkei.com/business/tech/semiconductors/nvidia-reinstates-jensen-huang-as-ceo"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/defense/china-expands-nuclear-submarine-fleet-with-us-strike-capability"/>
+        <rdf:li resource="https://asia.nikkei.com/business/pharmaceuticals/japanese-state-backed-lender-to-invest-in-late-stage-drug-trials"/>
+        <rdf:li resource="https://asia.nikkei.com/business/finance/japan-s-sumitomo-creates-fund-to-bring-ai-to-smaller-businesses"/>
+        <rdf:li resource="https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-claude-use-by-japanese-companies-up-10-fold-in-1-year"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/indonesia-s-ex-foreign-minister-agriculture-minister-named-vp-candidates"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/international-relations/india-announces-1.6bn-flood-recovery-package-for-nepal"/>
+        <rdf:li resource="https://asia.nikkei.com/spotlight/society/crime/indonesia-watchdogs-decry-tax-crime-gap-in-forfeiture-law"/>
+        <rdf:li resource="https://asia.nikkei.com/politics/pakistan-s-push-to-split-provinces-hits-resistance-from-bhutto-s-party"/>
+        <rdf:li resource="https://asia.nikkei.com/business/consumer/japan-s-ricoh-shoots-for-younger-buyers-with-stripped-down-cameras"/>
+        <rdf:li resource="https://asia.nikkei.com/business/energy/us-india-energy-ties-tighten-as-new-delhi-snaps-up-venezuelan-oil"/>
+        <rdf:li resource="https://asia.nikkei.com/spotlight/environment/japan-decarbonization-agency-invests-in-us-metal-recycling-startup"/>
+        <rdf:li resource="https://asia.nikkei.com/business/markets/trading-asia/crypto-exchange-s-collapse-hits-chinese-investors-hunting-for-yield"/>
+        <rdf:li resource="https://asia.nikkei.com/opinion/japan-s-new-spy-bureau-faces-a-long-road-to-five-eyes"/>
+        <rdf:li resource="https://asia.nikkei.com/business/automobiles/chinese-automakers-lead-japanese-rivals-in-39-markets-aided-by-evs"/>
+        <rdf:li resource="https://asia.nikkei.com/business/materials/corporate-japan-races-to-revive-rare-earth-supply-chain-amid-china-curbs"/>
+        <rdf:li resource="https://asia.nikkei.com/spotlight/your-week-in-asia/laos-least-developed-status-shift-tata-meeting-taiwan-local-elections"/>
+        <rdf:li resource="https://asia.nikkei.com/economy/demography/world-bank-s-india-poverty-estimates-questioned-over-scale-of-gains"/>
+        <rdf:li resource="https://asia.nikkei.com/business/food-beverage/the-ramen-lectures-japan-company-tries-new-expansion-strategy"/>
+        <rdf:li resource="https://asia.nikkei.com/business/media-entertainment/hello-kitty-owner-sanrio-bets-on-games-to-expand-global-reach"/>
+        <rdf:li resource="https://asia.nikkei.com/business/travel-leisure/restored-okinawa-castle-to-reopen-with-extensive-fire-safety-measures"/>
+        <rdf:li resource="https://asia.nikkei.com/business/media-entertainment/ai-good-for-business-but-may-sap-joy-of-creation-game-creator-hideo-kojima"/>
+        <rdf:li resource="https://asia.nikkei.com/life-arts/life/destinations/bangkok-revisited-fresh-finds-and-old-favorites"/>
+        <rdf:li resource="https://asia.nikkei.com/opinion/bro-hugs-no-deals-why-shenzhen-was-a-win-for-beijing"/>
+      </rdf:Seq>
+    </items>
+  </channel>
+  <item rdf:about="https://asia.nikkei.com/business/insurance/japan-life-insurers-profits-climb-20-on-strong-investment-returns">
+    <title><![CDATA[Japan life insurers' profits climb 20% on strong investment returns]]></title>
+    <link>https://asia.nikkei.com/business/insurance/japan-life-insurers-profits-climb-20-on-strong-investment-returns</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/markets/property/tokyo-existing-condo-prices-post-1st-year-on-year-drop-in-over-13-years">
+    <title><![CDATA[Tokyo existing condo prices post 1st year-on-year drop in over 13 years]]></title>
+    <link>https://asia.nikkei.com/business/markets/property/tokyo-existing-condo-prices-post-1st-year-on-year-drop-in-over-13-years</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/international-relations/countries-avoid-open-support-for-icc-as-trump-ramps-up-attacks">
+    <title><![CDATA[Countries avoid open support for ICC as Trump ramps up attacks]]></title>
+    <link>https://asia.nikkei.com/politics/international-relations/countries-avoid-open-support-for-icc-as-trump-ramps-up-attacks</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/automobiles/thailand-vehicle-production-hits-6-year-low-after-flooding">
+    <title><![CDATA[Thailand vehicle production hits 6-year low after flooding]]></title>
+    <link>https://asia.nikkei.com/business/automobiles/thailand-vehicle-production-hits-6-year-low-after-flooding</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/china-places-shanghai-party-chief-chen-jining-under-investigation">
+    <title><![CDATA[China places Shanghai party chief Chen Jining under investigation]]></title>
+    <link>https://asia.nikkei.com/politics/china-places-shanghai-party-chief-chen-jining-under-investigation</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/business-deals/japan-fund-advantage-partners-to-invest-in-finland-e-methane-project">
+    <title><![CDATA[Japan fund Advantage Partners to invest in Finland e-methane project]]></title>
+    <link>https://asia.nikkei.com/business/business-deals/japan-fund-advantage-partners-to-invest-in-finland-e-methane-project</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/spotlight/huawei-crackdown/china-s-huawei-says-it-has-homegrown-answer-to-us-chip-design-tool-curbs">
+    <title><![CDATA[China's Huawei says it has homegrown answer to US chip design tool curbs]]></title>
+    <link>https://asia.nikkei.com/spotlight/huawei-crackdown/china-s-huawei-says-it-has-homegrown-answer-to-us-chip-design-tool-curbs</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/markets/ipo/indonesia-and-thailand-drag-down-asean-s-2026-ipo-proceeds">
+    <title><![CDATA[Indonesia and Thailand drag down ASEAN's 2026 IPO proceeds]]></title>
+    <link>https://asia.nikkei.com/business/markets/ipo/indonesia-and-thailand-drag-down-asean-s-2026-ipo-proceeds</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/markets/asian-stocks-leap-on-return-of-nvidia-s-jensen-huang">
+    <title><![CDATA[Asian stocks leap on return of Nvidia's Jensen Huang]]></title>
+    <link>https://asia.nikkei.com/business/markets/asian-stocks-leap-on-return-of-nvidia-s-jensen-huang</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/food-beverage/asahi-taps-australian-brand-to-cultivate-japan-s-premium-gin-market">
+    <title><![CDATA[Asahi taps Australian brand to cultivate Japan's premium gin market]]></title>
+    <link>https://asia.nikkei.com/business/food-beverage/asahi-taps-australian-brand-to-cultivate-japan-s-premium-gin-market</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/economy/trade/indonesia-eu-trade-deal-sparks-ambitious-hopes-and-transition-concerns">
+    <title><![CDATA[Indonesia-EU trade deal sparks 'ambitious' hopes and transition concerns]]></title>
+    <link>https://asia.nikkei.com/economy/trade/indonesia-eu-trade-deal-sparks-ambitious-hopes-and-transition-concerns</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/spotlight/supply-chain/asia-s-nvidia-suppliers-give-cautious-welcome-to-huang-return">
+    <title><![CDATA[Asia's Nvidia suppliers give cautious welcome to Huang return]]></title>
+    <link>https://asia.nikkei.com/spotlight/supply-chain/asia-s-nvidia-suppliers-give-cautious-welcome-to-huang-return</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/tech/semiconductors/us-to-place-megaspeed-on-trade-blacklist-amid-nvidia-scandal">
+    <title><![CDATA[US to place Megaspeed on trade blacklist amid Nvidia scandal]]></title>
+    <link>https://asia.nikkei.com/business/tech/semiconductors/us-to-place-megaspeed-on-trade-blacklist-amid-nvidia-scandal</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/transportation/vietnam-awards-400m-high-speed-rail-study-to-french-led-consortium">
+    <title><![CDATA[Vietnam awards $400m high-speed rail study to French-led consortium]]></title>
+    <link>https://asia.nikkei.com/business/transportation/vietnam-awards-400m-high-speed-rail-study-to-french-led-consortium</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/anthropic-ipo-raises-the-bar-for-asia-s-ai-labs">
+    <title><![CDATA[Anthropic IPO raises the bar for Asia's AI labs]]></title>
+    <link>https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/anthropic-ipo-raises-the-bar-for-asia-s-ai-labs</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/automobiles/electric-vehicles/eu-s-ev-incentives-to-exclude-japan-made-cars-even-in-amended-proposal">
+    <title><![CDATA[EU's EV incentives to exclude Japan-made cars even in amended proposal]]></title>
+    <link>https://asia.nikkei.com/business/automobiles/electric-vehicles/eu-s-ev-incentives-to-exclude-japan-made-cars-even-in-amended-proposal</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/tech/semiconductors/huang-s-nvidia-return-sets-up-clash-with-china-hawks-in-congress">
+    <title><![CDATA[Huang's Nvidia return sets up clash with China hawks in Congress]]></title>
+    <link>https://asia.nikkei.com/business/tech/semiconductors/huang-s-nvidia-return-sets-up-clash-with-china-hawks-in-congress</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/technology/nikkei-asia-forum-the-global-chip-game-our-predictions-for-2027">
+    <title><![CDATA[Nikkei Asia Forum 'The Global Chip Game: Our predictions for 2027']]></title>
+    <link>https://asia.nikkei.com/business/technology/nikkei-asia-forum-the-global-chip-game-our-predictions-for-2027</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/economy/singapore-gdp-grows-6.1-in-q3-as-ai-demand-stays-strong">
+    <title><![CDATA[Singapore GDP grows 6.1% in Q3 as AI demand stays strong]]></title>
+    <link>https://asia.nikkei.com/economy/singapore-gdp-grows-6.1-in-q3-as-ai-demand-stays-strong</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/defense/japan-to-bolster-coast-guard-with-patrol-boats-drones-to-counter-china">
+    <title><![CDATA[Japan to bolster coast guard with patrol boats, drones to counter China]]></title>
+    <link>https://asia.nikkei.com/politics/defense/japan-to-bolster-coast-guard-with-patrol-boats-drones-to-counter-china</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/spotlight/asean-money/southeast-asia-s-concert-ticket-wars-turn-malaysian-fans-into-concierges">
+    <title><![CDATA[Southeast Asia's concert 'ticket wars' turn Malaysian fans into concierges]]></title>
+    <link>https://asia.nikkei.com/spotlight/asean-money/southeast-asia-s-concert-ticket-wars-turn-malaysian-fans-into-concierges</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/energy/tokyo-power-provider-to-unify-cleanup-of-fukushima-nuclear-accident-site">
+    <title><![CDATA[Tokyo power provider to unify cleanup of Fukushima nuclear accident site]]></title>
+    <link>https://asia.nikkei.com/business/energy/tokyo-power-provider-to-unify-cleanup-of-fukushima-nuclear-accident-site</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/japan-s-defense-spending-pitted-against-sales-tax-cut-in-budget-tug-of-war">
+    <title><![CDATA[Japan's defense spending pitted against sales tax cut in budget tug-of-war]]></title>
+    <link>https://asia.nikkei.com/politics/japan-s-defense-spending-pitted-against-sales-tax-cut-in-budget-tug-of-war</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/technology/japan-backs-kawasaki-heavy-s-sea-drone-trial-for-offshore-wind-inspections">
+    <title><![CDATA[Japan backs Kawasaki Heavy's sea drone trial for offshore wind inspections]]></title>
+    <link>https://asia.nikkei.com/business/technology/japan-backs-kawasaki-heavy-s-sea-drone-trial-for-offshore-wind-inspections</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/opinion/us-democrats-sweep-narrows-trump-s-iran-options-oil-markets-murky">
+    <title><![CDATA[US Democrats' sweep narrows Trump's Iran options; oil markets murky]]></title>
+    <link>https://asia.nikkei.com/opinion/us-democrats-sweep-narrows-trump-s-iran-options-oil-markets-murky</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/transportation/japan-trading-houses-grow-aircraft-part-ties-as-airlines-rely-on-aging-jets">
+    <title><![CDATA[Japan trading houses grow aircraft-part ties as airlines rely on aging jets]]></title>
+    <link>https://asia.nikkei.com/business/transportation/japan-trading-houses-grow-aircraft-part-ties-as-airlines-rely-on-aging-jets</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/tech/semiconductors/nvidia-reinstates-jensen-huang-as-ceo">
+    <title><![CDATA[Nvidia reinstates Jensen Huang as CEO]]></title>
+    <link>https://asia.nikkei.com/business/tech/semiconductors/nvidia-reinstates-jensen-huang-as-ceo</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/defense/china-expands-nuclear-submarine-fleet-with-us-strike-capability">
+    <title><![CDATA[China expands nuclear submarine fleet with US strike capability]]></title>
+    <link>https://asia.nikkei.com/politics/defense/china-expands-nuclear-submarine-fleet-with-us-strike-capability</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/pharmaceuticals/japanese-state-backed-lender-to-invest-in-late-stage-drug-trials">
+    <title><![CDATA[Japanese state-backed lender to invest in late-stage drug trials]]></title>
+    <link>https://asia.nikkei.com/business/pharmaceuticals/japanese-state-backed-lender-to-invest-in-late-stage-drug-trials</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/finance/japan-s-sumitomo-creates-fund-to-bring-ai-to-smaller-businesses">
+    <title><![CDATA[Japan's Sumitomo creates fund to bring AI to smaller businesses]]></title>
+    <link>https://asia.nikkei.com/business/finance/japan-s-sumitomo-creates-fund-to-bring-ai-to-smaller-businesses</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-claude-use-by-japanese-companies-up-10-fold-in-1-year">
+    <title><![CDATA[Anthropic Claude use by Japanese companies up 10-fold in 1 year]]></title>
+    <link>https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-claude-use-by-japanese-companies-up-10-fold-in-1-year</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/indonesia-s-ex-foreign-minister-agriculture-minister-named-vp-candidates">
+    <title><![CDATA[Indonesia's ex-foreign minister, agriculture minister named VP candidates]]></title>
+    <link>https://asia.nikkei.com/politics/indonesia-s-ex-foreign-minister-agriculture-minister-named-vp-candidates</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/international-relations/india-announces-1.6bn-flood-recovery-package-for-nepal">
+    <title><![CDATA[India announces $1.6bn flood-recovery package for Nepal]]></title>
+    <link>https://asia.nikkei.com/politics/international-relations/india-announces-1.6bn-flood-recovery-package-for-nepal</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/spotlight/society/crime/indonesia-watchdogs-decry-tax-crime-gap-in-forfeiture-law">
+    <title><![CDATA[Indonesia watchdogs decry tax crime gap in forfeiture law]]></title>
+    <link>https://asia.nikkei.com/spotlight/society/crime/indonesia-watchdogs-decry-tax-crime-gap-in-forfeiture-law</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/politics/pakistan-s-push-to-split-provinces-hits-resistance-from-bhutto-s-party">
+    <title><![CDATA[Pakistan's push to split provinces hits resistance from Bhutto's party]]></title>
+    <link>https://asia.nikkei.com/politics/pakistan-s-push-to-split-provinces-hits-resistance-from-bhutto-s-party</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/consumer/japan-s-ricoh-shoots-for-younger-buyers-with-stripped-down-cameras">
+    <title><![CDATA[Japan's Ricoh shoots for younger buyers with stripped-down cameras]]></title>
+    <link>https://asia.nikkei.com/business/consumer/japan-s-ricoh-shoots-for-younger-buyers-with-stripped-down-cameras</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/energy/us-india-energy-ties-tighten-as-new-delhi-snaps-up-venezuelan-oil">
+    <title><![CDATA[US-India energy ties tighten as New Delhi snaps up Venezuelan oil]]></title>
+    <link>https://asia.nikkei.com/business/energy/us-india-energy-ties-tighten-as-new-delhi-snaps-up-venezuelan-oil</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/spotlight/environment/japan-decarbonization-agency-invests-in-us-metal-recycling-startup">
+    <title><![CDATA[Japan decarbonization agency invests in US metal recycling startup]]></title>
+    <link>https://asia.nikkei.com/spotlight/environment/japan-decarbonization-agency-invests-in-us-metal-recycling-startup</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/markets/trading-asia/crypto-exchange-s-collapse-hits-chinese-investors-hunting-for-yield">
+    <title><![CDATA[Crypto exchange's collapse hits Chinese investors hunting for yield]]></title>
+    <link>https://asia.nikkei.com/business/markets/trading-asia/crypto-exchange-s-collapse-hits-chinese-investors-hunting-for-yield</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/opinion/japan-s-new-spy-bureau-faces-a-long-road-to-five-eyes">
+    <title><![CDATA[Japan's new spy bureau faces a long road to Five Eyes]]></title>
+    <link>https://asia.nikkei.com/opinion/japan-s-new-spy-bureau-faces-a-long-road-to-five-eyes</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/automobiles/chinese-automakers-lead-japanese-rivals-in-39-markets-aided-by-evs">
+    <title><![CDATA[Chinese automakers lead Japanese rivals in 39 markets, aided by EVs]]></title>
+    <link>https://asia.nikkei.com/business/automobiles/chinese-automakers-lead-japanese-rivals-in-39-markets-aided-by-evs</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/materials/corporate-japan-races-to-revive-rare-earth-supply-chain-amid-china-curbs">
+    <title><![CDATA[Corporate Japan races to revive rare-earth supply chain amid China curbs]]></title>
+    <link>https://asia.nikkei.com/business/materials/corporate-japan-races-to-revive-rare-earth-supply-chain-amid-china-curbs</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/spotlight/your-week-in-asia/laos-least-developed-status-shift-tata-meeting-taiwan-local-elections">
+    <title><![CDATA[Laos 'least-developed' status shift, Tata meeting, Taiwan local elections]]></title>
+    <link>https://asia.nikkei.com/spotlight/your-week-in-asia/laos-least-developed-status-shift-tata-meeting-taiwan-local-elections</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/economy/demography/world-bank-s-india-poverty-estimates-questioned-over-scale-of-gains">
+    <title><![CDATA[World Bank's India poverty estimates questioned over scale of gains]]></title>
+    <link>https://asia.nikkei.com/economy/demography/world-bank-s-india-poverty-estimates-questioned-over-scale-of-gains</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/food-beverage/the-ramen-lectures-japan-company-tries-new-expansion-strategy">
+    <title><![CDATA[The ramen lectures: Japan company tries new expansion strategy]]></title>
+    <link>https://asia.nikkei.com/business/food-beverage/the-ramen-lectures-japan-company-tries-new-expansion-strategy</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/media-entertainment/hello-kitty-owner-sanrio-bets-on-games-to-expand-global-reach">
+    <title><![CDATA[Hello Kitty owner Sanrio bets on games to expand global reach]]></title>
+    <link>https://asia.nikkei.com/business/media-entertainment/hello-kitty-owner-sanrio-bets-on-games-to-expand-global-reach</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/travel-leisure/restored-okinawa-castle-to-reopen-with-extensive-fire-safety-measures">
+    <title><![CDATA[Restored Okinawa castle to reopen with extensive fire safety measures]]></title>
+    <link>https://asia.nikkei.com/business/travel-leisure/restored-okinawa-castle-to-reopen-with-extensive-fire-safety-measures</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/business/media-entertainment/ai-good-for-business-but-may-sap-joy-of-creation-game-creator-hideo-kojima">
+    <title><![CDATA[AI good for business but may sap joy of creation: game creator Hideo Kojima]]></title>
+    <link>https://asia.nikkei.com/business/media-entertainment/ai-good-for-business-but-may-sap-joy-of-creation-game-creator-hideo-kojima</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/life-arts/life/destinations/bangkok-revisited-fresh-finds-and-old-favorites">
+    <title><![CDATA[Bangkok revisited: Fresh finds and old favorites]]></title>
+    <link>https://asia.nikkei.com/life-arts/life/destinations/bangkok-revisited-fresh-finds-and-old-favorites</link>
+  </item>
+  <item rdf:about="https://asia.nikkei.com/opinion/bro-hugs-no-deals-why-shenzhen-was-a-win-for-beijing">
+    <title><![CDATA[Bro hugs, no deals: Why Shenzhen was a win for Beijing]]></title>
+    <link>https://asia.nikkei.com/opinion/bro-hugs-no-deals-why-shenzhen-was-a-win-for-beijing</link>
+  </item>
+</rdf:RDF>

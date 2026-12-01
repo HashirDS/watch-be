@@ -1,0 +1,9 @@
+{
+  "url": "https://www.googleapis.com/youtube/v3/videos?part=statistics&id=wky_jlpbI2Q%2Cnaxe6LSQqhQ%2CLCV5myfx8IE%2Cg2v85nxBYNU%2CDJEPJ8qIAUo%2C9lodl9v17wU%2CTTCQw3OqEQc%2C_OFa2IpCGCI%2CmzE8E9mL0RQ%2Cfrj5OtLTsio%2C0w2frkHFyMc%2CKIwbnlCQFHE%2C7WTGLq7AOnE%2CDfkmhNlLlLY%2CycRjwv1jUIY%2CvAbArouHAug%2CUGAu1d8NKEI%2CaXeE6j6HTmA%2CWLgqFPh84CU%2CGgwTao0Tyas%2CIlE9vzj01eI%2CPZVr_tsY-6U%2CFi5Nj23FZ48%2C1uyILm3LIiA%2CqV71XgiYQ0U&key=REDACTED",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "etag": null,
+  "last_modified": null,
+  "fetched_at": "2026-11-24T16:12:41.963692+00:00",
+  "bytes": 6699
+}

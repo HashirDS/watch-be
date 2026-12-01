@@ -1,0 +1,9 @@
+{
+  "url": "https://mastodon.social/api/v1/timelines/tag/pakistan?limit=20",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "etag": "W/\"735c00961d46b3ee0b304a14d0be6c5b\"",
+  "last_modified": null,
+  "fetched_at": "2026-11-24T08:00:45.647956+00:00",
+  "bytes": 98484
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=president+sourcecountry%3APK&mode=artlist&maxrecords=25&format=json&timespan=1d&sort=datedesc",
+  "status": 429,
+  "content_type": null,
+  "etag": null,
+  "last_modified": null,
+  "fetched_at": "2026-11-24T08:03:24.678392+00:00",
+  "bytes": 444
+}

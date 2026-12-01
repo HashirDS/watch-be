@@ -1,0 +1,1132 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "WZk2f9wT_gajxIlgJ7H_pkceDcw",
+  "nextPageToken": "CBkQAA",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 476040,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "viizOu0-HsL-t3Cfwe7Zpfw4s9w",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wky_jlpbI2Q"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T07:50:29Z",
+        "channelId": "UCetGutYWSpaQPOOJooVbA-w",
+        "title": "Dovada: Călin Georgescu ESTE Președinte!",
+        "description": "Momentul eliberării din arest este un moment istoric. Milioane de români au avut lacrimi în ochi, emoția a fost una de nedescris!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wky_jlpbI2Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wky_jlpbI2Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wky_jlpbI2Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wky_jlpbI2Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wky_jlpbI2Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robert Turcescu Oficial",
+        "liveBroadcastContent": "live",
+        "publishTime": "2026-11-24T07:50:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qfimRYCtig3waCovimyC5wNhMw4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "naxe6LSQqhQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T07:42:51Z",
+        "channelId": "UCwBK7Cdk0wq8rCjxcvaoHzg",
+        "title": "ରାଷ୍ଟ୍ରପତିଙ୍କ କାରକେଡ୍ ଲମ୍ବା ଲାଇନ୍ | President Droupadi Murmu Arrives In Odisha | Argus News",
+        "description": "ରାଷ୍ଟ୍ରପତିଙ୍କ କାରକେଡ୍ ଲମ୍ବା ଲାଇନ୍ #ArgusNews #PresidentDroupadiMurmu ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/naxe6LSQqhQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/naxe6LSQqhQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/naxe6LSQqhQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/naxe6LSQqhQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/naxe6LSQqhQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Argus News",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T07:42:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1BGmY1meC21w8-kizR-d0n5j3G4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "LCV5myfx8IE"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T07:29:56Z",
+        "channelId": "UCUK49UvmYWYLiB7_bZFuFZQ",
+        "title": "ପହଞ୍ଚିଲେ ରାଷ୍ଟ୍ରପତି |President Droupadi Murmu Arrives in Bhubaneswar |2 Day Visit | Katak Bali Jatra",
+        "description": "ପହଞ୍ଚିଲେ ରାଷ୍ଟ୍ରପତି |President Droupadi Murmu Arrives in Bhubaneswar |2 Day Visit | Katak Bali Jatra ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LCV5myfx8IE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LCV5myfx8IE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LCV5myfx8IE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LCV5myfx8IE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LCV5myfx8IE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "News18 Odia",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T07:29:56Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UfFDK4YNKNEsgRR6NEtSXvqXJ5k",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "g2v85nxBYNU"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T07:15:14Z",
+        "channelId": "UC1vOCYEu3DfoI4fYcfWKmWA",
+        "title": "President Arrives in Odisha on Two-Day Visit, to Inaugurate Historic Cuttack Bali Jatra Today",
+        "description": "Kalinga TV is the fastest growing television channel in Odisha. Kalinga TV, being one of the most trusted channels in the state is ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g2v85nxBYNU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g2v85nxBYNU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g2v85nxBYNU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g2v85nxBYNU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/g2v85nxBYNU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Kalinga TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T07:15:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UhLBhEcQEAU-tkOE9sOP17zFcb8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "DJEPJ8qIAUo"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T07:15:39Z",
+        "channelId": "UCwoDmea2ns-lDPyDSGS-3iQ",
+        "title": "Poland&#39;s President Plays Street Football With Kids",
+        "description": "Poland's President Plays Street Football With Kids This Is How You Win the Hearts and Minds of Your People After an intense ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/DJEPJ8qIAUo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/DJEPJ8qIAUo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/DJEPJ8qIAUo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/DJEPJ8qIAUo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/DJEPJ8qIAUo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/DJEPJ8qIAUo/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "TheEricTConversation",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T07:15:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "oILZdFwQl1ag3dBSLmMmj7LcpKo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9lodl9v17wU"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T07:07:50Z",
+        "channelId": "UCd94Dq_01mNsntBPBSkJm7g",
+        "title": "이재명 대통령 중폭 개각…강금실 첫 여성 국정원장 나오나",
+        "description": "이재명 대통령 중폭 개각…강금실 첫 여성 국정원장 나오나 이재명 대통령이 외교·안보라인을 포함한 중폭 개각을 단행했습니다.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9lodl9v17wU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9lodl9v17wU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9lodl9v17wU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9lodl9v17wU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/9lodl9v17wU/sardefault.jpg",
+            "width": 344,
+            "height": 612
+          }
+        },
+        "channelTitle": "경원일보 TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T07:07:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GD4-VM8oIf6gj3BbEjs47MB3TTw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TTCQw3OqEQc"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T07:00:00Z",
+        "channelId": "UCzVkYDrojdX2zGF3nSJZllQ",
+        "title": "Let. Cmdr ADC Yashasvi Solanki with president of India 🇮🇳 #shorts #adc #motivation #president #yt",
+        "description": "Let. Cmdr ADC Yashasvi Solanki with president of India #shorts #adc #motivation #president #yt.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TTCQw3OqEQc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TTCQw3OqEQc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TTCQw3OqEQc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TTCQw3OqEQc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TTCQw3OqEQc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sanjeev Kumar",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T07:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-dahlGBkHVs6v4qRDJRTS5YBzZg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_OFa2IpCGCI"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T06:59:18Z",
+        "channelId": "UC-8vQ4eEpLSHfxgtGXDnXig",
+        "title": "Le président IB ne joue pas",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_OFa2IpCGCI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_OFa2IpCGCI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_OFa2IpCGCI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_OFa2IpCGCI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_OFa2IpCGCI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sidi Diallo De Safo",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T06:59:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "eV6IR-SB8e7YHb66YPr9CkJvrT4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mzE8E9mL0RQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T06:56:04Z",
+        "channelId": "UCIVhAcx_oZ5M5HQTBbmd1EA",
+        "title": "#funny #gaming #games #donaldtrump #joebiden #obama #president #fortnite #like #foryou",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mzE8E9mL0RQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mzE8E9mL0RQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mzE8E9mL0RQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mzE8E9mL0RQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mzE8E9mL0RQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Xenify_FN",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T06:56:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "lqNTfNWx5qFEDHxg4BT_VobfmWM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "frj5OtLTsio"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T06:51:48Z",
+        "channelId": "UClRWSjtKICEuSDJAzGCEddw",
+        "title": "ANGRY GITHURAI BUNGE PRESIDENT WANJOHI BLUST ABBY ZUENA FOR ATTACKING MARTHA WANGARI FOR JOINING DCP",
+        "description": "Mutembei TV is a Kenyan media platform, primarily operating as a YouTube channel,Facebook Page,Tiktok,Twitter, that focuses ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/frj5OtLTsio/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/frj5OtLTsio/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/frj5OtLTsio/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/frj5OtLTsio/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/frj5OtLTsio/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mutembei TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T06:51:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WFjnARmTRfhl7ZHn9BvxRJg2SkY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0w2frkHFyMc"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T06:14:06Z",
+        "channelId": "UCWJ4S_ATjTv8MInVm0Jbv4Q",
+        "title": "3 perks of being the president.",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0w2frkHFyMc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0w2frkHFyMc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0w2frkHFyMc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0w2frkHFyMc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0w2frkHFyMc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Legion animations.",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T06:14:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9gMRtKH2spUjJo9TxbyEwj39bkU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KIwbnlCQFHE"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T06:10:56Z",
+        "channelId": "UC-JFyL0zDFOsPMpuWu39rPA",
+        "title": "pmmodi | china | president",
+        "description": "சீன அதிபருக்கு அடுத்து பிரதமர் மோடி.. வெளியான ரிப்போர்ட் #pmmodi #china ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KIwbnlCQFHE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KIwbnlCQFHE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KIwbnlCQFHE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KIwbnlCQFHE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KIwbnlCQFHE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Thanthi TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T06:10:56Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "AS-8M9w7YdI6N6Mj6lkqxfNfCAc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "7WTGLq7AOnE"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T05:47:19Z",
+        "channelId": "UCitQljAzZSFKWESncXJ580g",
+        "title": "He Was Our First President That Was a Cat",
+        "description": "Jeff Dunham asks Bubba J about President Garfield... 'He was our first president that was a cat.' And just like Trump, he's orange ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7WTGLq7AOnE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7WTGLq7AOnE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7WTGLq7AOnE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7WTGLq7AOnE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7WTGLq7AOnE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Daily America",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T05:47:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ua-QsF6KOX2Uygv_KQdcSeUncUM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "DfkmhNlLlLY"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T05:33:43Z",
+        "channelId": "UC2CzLwbhTiI8pTKNVyrOnJQ",
+        "title": "Anwar defends meeting with Myanmar president",
+        "description": "Prime minister says the meeting helped resolve issues linked to refugees from the republic. Read More: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/DfkmhNlLlLY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/DfkmhNlLlLY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/DfkmhNlLlLY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/DfkmhNlLlLY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/DfkmhNlLlLY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/DfkmhNlLlLY/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Free Malaysia Today",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T05:33:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wvC7oW1yxQSh2E8DHXF1sgFNsHk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ycRjwv1jUIY"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T05:15:24Z",
+        "channelId": "UCcMpOK0trWeXoVGTsnr4yFg",
+        "title": "2 Calon Kuat Wapres Pengganti Gibran",
+        "description": "2 Calon Kuat Wapres Pengganti Gibran.. presiden Prabowo beserta ketua MPR muzani hari ini mengumumkan dua calon kuat ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ycRjwv1jUIY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ycRjwv1jUIY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ycRjwv1jUIY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ycRjwv1jUIY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ycRjwv1jUIY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "KUNCI SEJARAH",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T05:15:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nQPet0JUyWE_vfiU7spFxKzqhFY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vAbArouHAug"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T05:13:43Z",
+        "channelId": "UC-FyegCMtN9wJwW1Lx4O0EA",
+        "title": "W president #president #obama #skit",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vAbArouHAug/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vAbArouHAug/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vAbArouHAug/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vAbArouHAug/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vAbArouHAug/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Geraghty ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T05:13:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "tCuG1IJ0n0bU4YDy5LP-KLdL8Xc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "UGAu1d8NKEI"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T05:10:10Z",
+        "channelId": "UCjzdX_Ywi84vD3SdQFs4eAA",
+        "title": "presiden Prabowo sodorkan calon wapres BP.sugiono .Amran Sulaiman mentri ertanian",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UGAu1d8NKEI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UGAu1d8NKEI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UGAu1d8NKEI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UGAu1d8NKEI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UGAu1d8NKEI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "YAN CHANEL 88",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T05:10:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GkiU48yevBeqnLs1eTbWetrWkK4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "aXeE6j6HTmA"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T05:07:15Z",
+        "channelId": "UCTIt6efvWu-WCoqSS72ordQ",
+        "title": "حبّك للرئـيـس لا يعني التنازل عن حقوقك..",
+        "description": "حبّك للرئـيـس لا يعني التنازل عن حقوقك..",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aXeE6j6HTmA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aXeE6j6HTmA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aXeE6j6HTmA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aXeE6j6HTmA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aXeE6j6HTmA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Nasaem Radio",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T05:07:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "gEDPzL3BIUJPlUJIQZgfhqZSNKI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WLgqFPh84CU"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T05:03:53Z",
+        "channelId": "UC95PE_wvETZdTGfbZkIk-zg",
+        "title": "Where Does The President Live...⁉️⁉️ #podcast #youshouldknow #yskpodcast",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WLgqFPh84CU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WLgqFPh84CU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WLgqFPh84CU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WLgqFPh84CU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WLgqFPh84CU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "YSK Podcast",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T05:03:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "27i2JGZ0kAF_RIq6SzDEdeGfyzU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GgwTao0Tyas"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T04:57:14Z",
+        "channelId": "UCMMJtoU6G17QTJqfwvinc-A",
+        "title": "She Sang for a President — Her Dress Sold for $4.8M ❤️",
+        "description": "On the nineteenth of May, nineteen sixty-two, Marilyn Monroe walked onto the stage at Madison Square Garden and sang Happy ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GgwTao0Tyas/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GgwTao0Tyas/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GgwTao0Tyas/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GgwTao0Tyas/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GgwTao0Tyas/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/GgwTao0Tyas/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Icons of Cinema",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T04:57:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "lQ9KpeffnBKkclyKC35aKa5P1HU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "IlE9vzj01eI"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T04:54:16Z",
+        "channelId": "UCH7LI4NAy6rIGgfWLNyPk9w",
+        "title": "President kalian gini gak?",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/IlE9vzj01eI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/IlE9vzj01eI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/IlE9vzj01eI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/IlE9vzj01eI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/IlE9vzj01eI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rifkiriv",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T04:54:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GpXctiaPxEAXQ3ue7vdr79HvKnE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "PZVr_tsY-6U"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T04:52:26Z",
+        "channelId": "UCMqY1qrpyOXWpq_34IRdOBg",
+        "title": "President Droupadi Murmu to Inaugurate Historic Cuttack Bali Jatra Today | Odisha&#39;s Grand Festival",
+        "description": "President Droupadi Murmu to Inaugurate Historic Cuttack Bali Jatra Today | Odisha's Grand Festival #BaliJatra2026 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PZVr_tsY-6U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PZVr_tsY-6U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PZVr_tsY-6U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PZVr_tsY-6U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PZVr_tsY-6U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sonali 24 Odisha",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T04:52:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "M_3YlA8f5hUqDmm_wy1HEQytQ4A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Fi5Nj23FZ48"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T04:45:03Z",
+        "channelId": "UCebuQn02eJhHGTGUGzqpCYQ",
+        "title": "박정희대통령 장가 잘 갔다!",
+        "description": "1974년 8월 6일, 청와대 오찬에서 필리핀 외무장관 로물로가 박정희 대통령을 행운아라고 불렀다는 일화가 전해집니다. 그 이유는 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Fi5Nj23FZ48/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Fi5Nj23FZ48/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Fi5Nj23FZ48/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Fi5Nj23FZ48/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Fi5Nj23FZ48/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/Fi5Nj23FZ48/sardefault.jpg",
+            "width": 941,
+            "height": 1672
+          }
+        },
+        "channelTitle": "머니빌런",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T04:45:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hCsSISuyErJ2KvXICyGMkyHdbLo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "1uyILm3LIiA"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T04:44:06Z",
+        "channelId": "UClHZt4kyt5U-eH2A-U6sjCg",
+        "title": "Di telepon Presiden Prabowo#kadesjalancagak#wapres",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1uyILm3LIiA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1uyILm3LIiA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1uyILm3LIiA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1uyILm3LIiA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1uyILm3LIiA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Indra Zainal Chanel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T04:44:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "O9ZxjDA5MLfqWrxLWaQlnkJ5d9c",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qV71XgiYQ0U"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T01:37:37Z",
+        "channelId": "UCJwiHkc7cJgBeH7mh5DwgGA",
+        "title": "PRESIDENT TRUMP SIGNS VETERANS PAY INCREASE INTO LAW! Here s Your New Pay &amp; First Payment Date",
+        "description": "FREE VA DISABILITY COMPENSATION REVIEW** Get help understanding your VA disability compensation options and get it ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qV71XgiYQ0U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qV71XgiYQ0U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qV71XgiYQ0U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qV71XgiYQ0U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qV71XgiYQ0U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Veterans InfoTap",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T01:37:37Z"
+      }
+    }
+  ]
+}

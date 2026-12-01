@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "155 km E of Noda, Japan",
+        "time": 1794456452379,
+        "updated": 1794457701040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txqx",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txqx.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000txqx",
+        "ids": ",us7000txqx,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 1.689,
+        "rms": 0.62,
+        "gap": 142,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 155 km E of Noda, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.6115,
+          40.3593,
+          33.039
+        ]
+      },
+      "id": "us7000txqx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.4,
+        "place": "South Sandwich Islands region",
+        "time": 1794455156644,
+        "updated": 1794462654522,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txqr",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txqr.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.22,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 449,
+        "net": "us",
+        "code": "7000txqr",
+        "ids": ",us7000txqr,",
+        "sources": ",us,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 67,
+        "dmin": 7.471,
+        "rms": 0.68,
+        "gap": 69,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.4 - South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.0288,
+          -59.0326,
+          121.557
+        ]
+      },
+      "id": "us7000txqr"
+    }
+  ]
+}

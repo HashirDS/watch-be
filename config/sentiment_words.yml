@@ -1,0 +1,102 @@
+# Presidential Watch headline SENTIMENT words (tone of the headline). Owned by the operator.
+#
+# This is tone, not stance: "Officer killed in attack" is a negative headline whatever it says
+# about the office. Stance has its own lists (stance_cues.*.yml).
+#
+# Read on every scoring pass. Entries are matched as whole words/phrases after normalisation
+# (case-folded; Urdu letters folded, diacritics dropped), in English, Urdu script and Roman Urdu.
+# More positive words than negative words -> positive, and the reverse -> negative; a tie -> neutral.
+# With no word found, English text falls back to TextBlob, but only when the text is clearly
+# opinionated (|polarity| >= 0.3 and subjectivity >= 0.4). Urdu uses these lists only.
+#
+# Starter list: the main product's word lists (services/sentiment.py) plus inflections of the
+# same words. Edit freely; do not tune it to make the split look a particular way.
+
+negative:
+  # English
+  - protest
+  - protests
+  - protesters
+  - attack
+  - attacks
+  - attacked
+  - killed
+  - kill
+  - kills
+  - killing
+  - blast
+  - blasts
+  - clash
+  - clashes
+  - strike
+  - strikes
+  - shutdown
+  - inflation
+  - corruption
+  - corrupt
+  - firing
+  - injured
+  - violence
+  - violent
+  - terror
+  - terrorist
+  - terrorism
+  - scandal
+  - crisis
+  - arrested
+  - banned
+  # Roman Urdu
+  - dharna
+  - mazloom
+  - zalim
+  - bandish
+  - mahaaz
+  # Urdu
+  - احتجاج
+  - دھرنا
+  - قتل
+  - حملہ
+  - دھماکہ
+  - ہلاک
+  - زخمی
+  - فائرنگ
+  - فساد
+  - کرپشن
+  - مہنگائی
+  - بندش
+  - مظاہرہ
+  - تشدد
+  - دھمکی
+  - بدعنوانی
+  - گرفتار
+
+positive:
+  # English
+  - peace
+  - progress
+  - relief
+  - agreement
+  - agreements
+  - victory
+  - development
+  - celebrates
+  - celebration
+  - welcomed
+  # Roman Urdu
+  - kamyab
+  - aman
+  - taraqqi
+  - khushali
+  - jeet
+  - madad
+  - ittefaq
+  # Urdu
+  - کامیاب
+  - امن
+  - ترقی
+  - خوشحالی
+  - جیت
+  - اعزاز
+  - مدد
+  - اتفاق
+  - فتح

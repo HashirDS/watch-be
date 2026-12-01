@@ -1,0 +1,9 @@
+{
+  "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22Asif+Ali+Zardari%22&limit=50&sort=latest",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "etag": "W/\"44829-Na5/DwPfDoKMTCZ6jdZoOKvRyzU\"",
+  "last_modified": null,
+  "fetched_at": "2026-11-24T16:12:41.323098+00:00",
+  "bytes": 280617
+}

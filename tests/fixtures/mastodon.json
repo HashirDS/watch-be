@@ -1,0 +1,86 @@
+[
+  {
+    "id": "22007587",
+    "name": "HobbyABook",
+    "url": "https://mastodon.social/tags/hobbyabook",
+    "history": [
+      {
+        "day": "1794441600",
+        "accounts": "85",
+        "uses": "345"
+      },
+      {
+        "day": "1794355200",
+        "accounts": "0",
+        "uses": "0"
+      },
+      {
+        "day": "1794268800",
+        "accounts": "0",
+        "uses": "0"
+      },
+      {
+        "day": "1794182400",
+        "accounts": "0",
+        "uses": "0"
+      },
+      {
+        "day": "1794096000",
+        "accounts": "0",
+        "uses": "0"
+      },
+      {
+        "day": "1794009600",
+        "accounts": "0",
+        "uses": "0"
+      },
+      {
+        "day": "1793923200",
+        "accounts": "0",
+        "uses": "0"
+      }
+    ]
+  },
+  {
+    "id": "264211",
+    "name": "veteransday",
+    "url": "https://mastodon.social/tags/veteransday",
+    "history": [
+      {
+        "day": "1794441600",
+        "accounts": "40",
+        "uses": "50"
+      },
+      {
+        "day": "1794355200",
+        "accounts": "211",
+        "uses": "255"
+      },
+      {
+        "day": "1794268800",
+        "accounts": "12",
+        "uses": "13"
+      },
+      {
+        "day": "1794182400",
+        "accounts": "10",
+        "uses": "10"
+      },
+      {
+        "day": "1794096000",
+        "accounts": "6",
+        "uses": "6"
+      },
+      {
+        "day": "1794009600",
+        "accounts": "2",
+        "uses": "2"
+      },
+      {
+        "day": "1793923200",
+        "accounts": "4",
+        "uses": "11"
+      }
+    ]
+  }
+]

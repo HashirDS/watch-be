@@ -1,0 +1,19 @@
+flask
+flask-sqlalchemy
+flask-cors
+requests
+feedparser
+textblob
+flask_socketio
+simple-websocket
+gunicorn
+eventlet
+beautifulsoup4
+google-api-python-client
+groq>=0.9.0
+python-dotenv
+
+# Optional: Gemini image fallback for Situation Assessment (set GEMINI_API_KEY)
+google-generativeai>=0.8.0
+Flask-Migrate>=4.1
+PyYAML>=6.0
